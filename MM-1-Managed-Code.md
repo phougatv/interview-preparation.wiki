@@ -1,10 +1,8 @@
-## What is "Managed Code"?
-Code whose execution is managed and supervised by a runtime (in this case CLR, regardless of the implementation for e.g. **Mono, .NET Framework, .NET Core/.NET 5+**) is called managed code.<br/>
-Managed code is written in one of the high-level languages that can be run on top of .NET such as C#, F# and others.  
+## What is Managed Code?
+Code whose execution is managed and supervised by a runtime (in this case CLR, regardless of the implementation for e.g. **Mono, .NET Framework, .NET Core/.NET 5+**) is called managed code. Managed code is written in one of the high-level languages that can be run on top of .NET such as C#, F# and others.
 
-CLR is in charge of taking the managed code, compiling it into machine code then executing it. On top of that, it provides important services such as, **automatic memory management**, **security boundaries**, and **type safety** just to name a few.  
-
-When you compile code written in those languages with their respective compiler, you don't get machine code. You get **Intermediate Language** code which the CLR then compiles and executes.
+## What is Unmanaged Code?
+Code 
 
 ## What is IL & how it is executed?
 It is a product of compilation of code written in high-level .NET languages (C#, F# and others). Once you compile your code written in one of these languages, you will get a binary that is made out of IL. It is important to note that the IL is independent from any specific language that runs on top of the CLR.  
