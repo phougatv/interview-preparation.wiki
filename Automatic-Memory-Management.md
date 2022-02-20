@@ -19,7 +19,8 @@ To improve performance, the CLR allocates memory for large objects in a separate
 ## Explain GC generations and performance?
 
 ## Now answer the following questions→
-1. What is automatic memory management?
-2. What are the advantages of automatic memory allocation?
+1. What is automatic memory management in .NET?
+2. What are the advantages of automatic memory management?
 3. What is managed heap?
+4. What are the
 
