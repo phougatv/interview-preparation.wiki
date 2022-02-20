@@ -15,9 +15,10 @@ Intermediate Language is sometimes also called Common Intermediate Language (CIL
 Any code that runs outside the context of CLR is known as **unmanaged code**.
 CLR allows passing the boundaries between managed and unmanaged world, this is called **interoperability** or just **interop**.  
 
-However, it is important to note that once you do this, when the code passes the boundaries of the runtime, the actual management of the execution is again in the hand of unmanaged code.  
+However, it is important to note that once you do this, when the code passes the boundaries of the runtime, the actual management of the execution is again in the hand of unmanaged code.    
 
-C# allows the use of unmanaged constructs such as pointers directly in code by utilizing what is know as **unsafe context**  
+## Is code written in the _unsafe_ context managed or unmanaged?
+
 
 * [What is difference between unsafe code and unmanaged code in C#?](https://stackoverflow.com/questions/3771042/what-is-difference-between-unsafe-code-and-unmanaged-code-in-c?noredirect=1&lq=1#answer-3771092)
 * [Is C# unsafe code managed?](https://stackoverflow.com/questions/37696371/is-c-sharp-unsafe-code-managed)
