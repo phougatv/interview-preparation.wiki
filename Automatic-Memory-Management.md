@@ -1,8 +1,5 @@
 ## What is automatic memory management?
-Automatic memory management is one of the services that the CLR provides during [Managed Execution](https://docs.microsoft.com/en-us/dotnet/standard/managed-execution-process). The CLR's GC manages the allocation and release of memory for an application. Automatic memory management can eliminate common problems, such as forgetting to free an object and causing a memory leak, or attempting to access memory for an object that has already been freed. This section describes how the garbage collector allocates and releases memory.
-
-## What is managed heap?
-When you initialize a new process, the CLR reserves a contiguous region of address space for the process. This reserved address space is called the managed heap.
+Automatic memory management is one of the services that the CLR provides during [Managed Execution](https://docs.microsoft.com/en-us/dotnet/standard/managed-execution-process). The CLR's GC manages the allocation and release of memory for an application. Automatic memory management can eliminate common problems, such as forgetting to free an object and causing a memory leak, or attempting to access memory for an object that has already been freed. This section describes how the garbage collector allocates and releases memory.  
 
 ## How memory is allocated?
 When you initialize a new process, the CLR reserves a contiguous region of address space for the process. This reserved address space is called the managed heap. The managed heap maintains a pointer to the address where the next object in the heap will be allocated. Initially, this pointer is set to the managed heap's base address.  
