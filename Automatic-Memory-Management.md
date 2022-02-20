@@ -1,4 +1,3 @@
-## What is automatic memory management?
 Automatic memory management is one of the services that the CLR provides during [Managed Execution](https://docs.microsoft.com/en-us/dotnet/standard/managed-execution-process). The CLR's GC manages the allocation and release of memory for an application. Automatic memory management can eliminate common problems, such as forgetting to free an object and causing a memory leak, or attempting to access memory for an object that has already been freed. This section describes how the garbage collector allocates and releases memory.  
 
 ## How memory is allocated?
@@ -14,6 +13,7 @@ As long as address space is available, the garbage collector continues to alloca
 ## Explain GC generations and performance?
 
 ## Now answer the following questions→
-1. What are the advantages of automatic memory allocation?
-2. What is managed heap?
+1. What is automatic memory management?
+2. What are the advantages of automatic memory allocation?
+3. What is managed heap?
 
