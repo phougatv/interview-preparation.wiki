@@ -13,3 +13,5 @@ As long as address space is available, the garbage collector continues to alloca
 
 ## Who releases memory and how it is released?
 ## Explain GC generations and performance?
+
+Answer the following questions after thoroughly reading this page ->
