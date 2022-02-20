@@ -6,14 +6,14 @@ CLR is in charge of taking the managed code, compiling it into machine code then
 
 When you compile code written in those languages with their respective compiler, you don't get machine code. You get **Intermediate Language** code which the CLR then compiles and executes.
 
-# What is IL & how it is executed?
+## What is IL & how it is executed?
 It is a product of compilation of code written in high-level .NET languages (C#, F# and others). Once you compile your code written in one of these languages, you will get a binary that is made out of IL. It is important to note that the IL is independent from any specific language that runs on top of the CLR.  
 
 Once you produce IL from your high-level code, you will most likely want to run it. This is where the CLR takes over and starts the process of **Just-In-Time** compiling, or **JIT-ing** your code from IL to machine code that can actually be run on a CPU. In this way, the CLR knows exactly what your code is doing and can effectively manage it.  
 
 Intermediate Language is sometimes also called Common Intermediate Language (CIL) or Microsoft Intermediate Language (MSIL).
 
-# What is unmanaged code interoperability?
+## What is unmanaged code interoperability?
 Any code that runs outside the context of CLR is known as **unmanaged code**.
 CLR allows passing the boundaries between managed and unmanaged world, this is called **interoperability** or just **interop**.  
 
