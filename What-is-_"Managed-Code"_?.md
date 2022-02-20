@@ -13,5 +13,15 @@ It is a product of compilation of code written in high-level .NET languages (C#,
 <br/>
 <br/>
 Once you produce IL from your high-level code, you will most likely want to run it. This is where the CLR takes over and starts the process of **Just-In-Time** compiling, or **JIT-ing** your code from IL to machine code that can actually be run on a CPU. In this way, the CLR knows exactly what your code is doing and can effectively manage it.
+<br/>
+<br/>
+Intermediate Language is sometimes also called Common Intermediate Language (CIL) or Microsoft Intermediate Language (MSIL).
 
 # Unmanaged code interoperability
+CLR allows passing the boundaries between managed and unmanaged world, this is called **interoperability** or just **interop**.
+<br/>
+<br/>
+However, it is important to note that once you do this, when the code passes the boundaries of the runtime, the actual management of the execution is again in the hand of unmanaged code.
+<br/>
+<br/>
+C# allows the use of unmanaged constructs such as pointers directly in code by utilizing what is know as **unsafe context**
