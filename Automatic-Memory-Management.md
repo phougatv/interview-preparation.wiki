@@ -11,7 +11,10 @@ All [reference types](https://docs.microsoft.com/en-us/dotnet/csharp/language-re
 
 As long as address space is available, the garbage collector continues to allocate space for new objects in this manner. Allocating memory from the managed heap is faster than unmanaged memory allocation. Because the runtime allocates memory for an object by adding a value to a pointer, it is almost as fast as allocating memory from the stack. In addition, because new objects that are allocated consecutively are stored contiguously in the managed heap, an application can access the objects very quickly.
 
-## Who releases memory and how it is released?
+## How memory is released?
 ## Explain GC generations and performance?
 
-Answer the following questions after thoroughly reading this page ->
+Try answering the following questions after thoroughly reading this page ->
+1. What are the advantages of automatic memory allocation?
+1. What is managed heap?
+
