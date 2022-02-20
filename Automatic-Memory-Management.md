@@ -13,7 +13,7 @@ As long as address space is available, the garbage collector continues to alloca
 
 ## Explain GC generations and performance?
 
-## Answer the following questions→
+## Now answer the following questions→
 1. What are the advantages of automatic memory allocation?
 2. What is managed heap?
 
