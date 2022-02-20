@@ -18,6 +18,7 @@ Once you produce IL from your high-level code, you will most likely want to run 
 Intermediate Language is sometimes also called Common Intermediate Language (CIL) or Microsoft Intermediate Language (MSIL).
 
 # What is unmanaged code interoperability?
+Any code that runs outside the context of CLR is known as **unmanaged code**.
 CLR allows passing the boundaries between managed and unmanaged world, this is called **interoperability** or just **interop**.
 <br/>
 <br/>
