@@ -29,9 +29,9 @@ It is a service provided by CLR during the [Managed Execution](https://docs.micr
 
 ### 2. What are the advantages or why do we need automatic memory management?
 * Developers don't have to write code to perform memory management tasks, saving a lot of time.
-* Elimination of common problems
-*     Forgetting to free an object and causing a memory leak
-*     Attempting to access an object that has already been freed
+* Elimination of common problems -
+     - Forgetting to free an object and causing a memory leak
+     - Attempting to access an object that has already been freed
 
 ### 3. What is managed heap?
 
