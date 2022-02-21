@@ -52,3 +52,9 @@ The **GC's optimizing engine** determines the best time to perform a collection 
 
 ## 12. How does the GC determines which objects are not needed while releasing memory?
 GC determines which objects are no longer being used by examining the application's roots. Every application has a set of roots, each root either refers to an object on the managed heap or is set to null.
+
+***
+
+### Unanswered Questions
+1. Is IL generated for managed code only?
+2. Is code written in the unsafe context managed or unmanaged?
