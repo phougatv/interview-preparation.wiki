@@ -47,7 +47,10 @@ Managed Heap memory allocation is faster then the unmanaged memory allocation, b
 
 In addition, because new objects that are allocated consecutively are stored contiguously in the managed heap, an application can access the objects very quickly.
 
-### How releasing memory works?
+### 6. Who determines when to perform garbage collection?
+The **GC's optimizing engine** determines the best time to perform a collection based on the allocations made.
+
+### 7. How does the GC determines which objects are not needed while releasing memory?
 
 ## 3. Cleanup Unmanaged Resources
 
