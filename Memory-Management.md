@@ -24,11 +24,14 @@ However, it is important to note that once you do this, when the code passes the
 
 ### Unanswered Questions
 
-### 1. What is automatic memory management?
-It is a service provided by CLR during the [Managed Execution](https://docs.microsoft.com/en-us/dotnet/standard/managed-execution-process). CLR's GC manages the allocation and release of memory for an application.  
+### 1. What is automatic memory management (AMM)?
+It is a service provided by CLR during the [Managed Execution](https://docs.microsoft.com/en-us/dotnet/standard/managed-execution-process) where CLR's GC manages the allocation and release of memory for an application.  
 
-### 2. What are the advantages automatic memory management? / Why do we need automatic memory management?
-
+### 2. What are the advantages or why do we need automatic memory management?
+* Developers don't have to write code to perform memory management tasks, saving a lot of time.
+* Elimination of common problems
+*     Forgetting to free an object and causing a memory leak
+*     Attempting to access an object that has already been freed
 
 ### 3. What is managed heap?
 
