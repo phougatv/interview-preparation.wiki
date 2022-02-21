@@ -5,7 +5,7 @@
 2. Is code written in the unsafe context managed or unmanaged?
 
 ### 1. What is Managed Code?
-The code written in one of the high-level languages (that can be run on top of .NET such as C#, F# and others) upon compilation generates [IL](https://docs.microsoft.com/en-us/dotnet/standard/managed-code#intermediate-language--execution) whose execution is managed and supervised by a runtime (in this case CLR, regardless of the implementation for e.g. **Mono, .NET Framework, .NET Core/.NET 5+**) is called managed code.  
+The code written in one of the high-level languages (that can be run on top of .NET such as C#, F# and others) which upon compilation generates the [IL](https://docs.microsoft.com/en-us/dotnet/standard/managed-code#intermediate-language--execution) whose execution is managed and supervised by a runtime (in this case CLR, regardless of the implementation for e.g. **Mono, .NET Framework, .NET Core/.NET 5+**) is called managed code.  
 
 ### 2. What is Unmanaged Code?
 Code that runs outside the context of CLR is called unmanaged code.  
@@ -33,8 +33,20 @@ It is a service provided by CLR during the [Managed Execution](https://docs.micr
      - Forgetting to free an object and causing a memory leak
      - Attempting to access an object that has already been freed
 
-### 3. What is managed heap?
+### 3. What is Managed Heap?
+When a new process is initialized, the CLR reserves a contiguous region of address space for this process, this reserved address space is called the managed heap.
 
+### 4. How memory allocation works?
+The managed heap (defined in the previous question) maintains a pointer to the address where the next object in the heap will be allocated. Initially, this pointer is set to the managed heap's base address. All reference types are allocated on the managed heap.  
+
+When an application creates the first reference type, memory is allocated for the type at the base address of the managed heap. When the application creates next object, the GC allocates memory for it in the address space immediately following the first object. As long as the space is available on the managed heap, the GC continues to allocate memory for new objects in this manner.  
+
+### 5. Which is faster, managed heap memory allocation or unmanaged memory allocation and why?
+Managed Heap memory allocation is faster then the unmanaged memory allocation, because the CLR allocates memory for an object by adding a value to a pointer, it is almost as fast as allocating memory from the stack.  
+
+In addition, because new objects that are allocated consecutively are stored contiguously in the managed heap, an application can access the objects very quickly.
+
+### How releasing memory works?
 
 ## 3. Cleanup Unmanaged Resources
 
