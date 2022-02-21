@@ -20,9 +20,9 @@ Any code that runs outside the context of CLR is known as unmanaged code. CLR al
 
 However, it is important to note that once you do this, when the code passes the boundaries of the runtime, the actual management of the execution is again in the hand of unmanaged code.
 
-## 2. Automatic Memory Management
+***
 
-### Unanswered Questions
+## 2. Automatic Memory Management
 
 ### 1. What is automatic memory management (AMM)?
 It is a service provided by CLR during the [Managed Execution](https://docs.microsoft.com/en-us/dotnet/standard/managed-execution-process) where CLR's GC manages the allocation and release of memory for an application.  
@@ -47,11 +47,28 @@ Managed Heap memory allocation is faster then the unmanaged memory allocation, b
 
 In addition, because new objects that are allocated consecutively are stored contiguously in the managed heap, an application can access the objects very quickly.
 
-### 6. Who determines when to perform garbage collection?
+### 6. What is an application's root and what does it contains?
+An application's root is a storage location maintained by **Just-in-time (JIT)** compiler and **CLR**. It either containing null or a reference to an object on the managed heap of the application. If it contains a reference than that reference can fall into any of the following categories -
+- References to global objects (though these are not allowed in C#, CIL code does permit allocation of global objects)
+- References to any static objects/static fields
+- References to local objects within an application's code base
+- References to object parameters passed into a method
+- References to objects waiting to be finalized
+- References to parameters on a thread's stack
+- References to CPU registers
+
+### 7. Who determines when to perform garbage collection?
 The **GC's optimizing engine** determines the best time to perform a collection based on the allocations made.
 
-### 7. How does the GC determines which objects are not needed while releasing memory?
+### 8. How does the GC determines which objects are not needed while releasing memory?
+GC determines which objects are no longer being used by examining the application's roots. Every application has a set of roots, each root either refers to an object on the managed heap or is set to null. 
+
+***
 
 ## 3. Cleanup Unmanaged Resources
 
+***
+
 ## 4. Garbage Collection
+
+***
