@@ -12,3 +12,11 @@
 ## Entity Framework
 
 ## MS SQL
+
+## Kubernetes
+
+## Docker
+
+## Azure
+
+## OpenShift
