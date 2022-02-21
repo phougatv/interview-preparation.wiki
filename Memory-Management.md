@@ -14,18 +14,26 @@ Any code that runs outside the context of CLR is known as unmanaged code. CLR al
 
 However, it is important to note that once you do this, when the code passes the boundaries of the runtime, the actual management of the execution is again in the hand of unmanaged code.
 
-## 5. What is automatic memory management (AMM)?
-It is a service provided by CLR during the [Managed Execution](https://docs.microsoft.com/en-us/dotnet/standard/managed-execution-process) where CLR's GC manages the allocation and release of memory for an application.  
+## 5. What is automatic memory management (AMM)? Mention a few of its advantages.
+It is a service provided by CLR's GC during the [Managed Execution](https://docs.microsoft.com/en-us/dotnet/standard/managed-execution-process) where GC manages the allocation and release of memory for an application.  
 
-## 6. What are the advantages or why do we need automatic memory management?
-* Developers don't have to write code to perform memory management tasks, saving a lot of time.
-* Elimination of common problems -
-     - Error prone custom memory management code
-     - Forgetting to free an object and causing a memory leak
-     - Attempting to access an object that has already been freed
+Its advantages -
+- Frees developers from having to manually release memory.
+- Allocates objects on the managed heap efficiently.
+- Reclaims objects that are no longer being used, clears their memory, and keeps the memory available for future allocations. Managed objects automatically get clean content to start with, so their constructors don't have to initialize every data field.
+- Provides memory safety by making sure that an object cannot use for itself the memory allocated for another object.
 
-## 7. What is Managed Heap?
-When a new process is initialized, the CLR reserves a contiguous region of address space for this process, this reserved address space is called the managed heap.
+## 7. What is Managed Heap / Virtual Address Space?
+When a new process is initialized, the CLR reserves a contiguous region of address space for this process, this reserved address space is called the managed heap.  
+Fundamentals of memory-
+- By default, on 32-bit computers, each process has a 2-GB user-mode managed heap.
+- As an application developer, you work only with managed heap and never manipulate physical memory directly.
+- GC allocates and frees virtual memory for you on the managed heap.
+- Virtual memory can be in 3 states-
+    - **Free -** _Block of memory has no references to it and is available for allocation._
+    - **Reserved -** _Block of memory is available for your use and cannot be used for any other allocation request. However, you cannot store data to this memory block until it is committed._
+    - **Committed -** _Block of memory is assigned to physical storage._
+- Managed heap can get fragmented, meaning that there are free blocks, also known as holes, in the managed heap. When a virtual memory allocation is requested, the GC has to find a single free block that is large enough to satisfy that allocation request. Even if you have 2 GB of free space, an allocation that requires 2 GB will be unsuccessful unless all of that free space is in a single address block.
 
 ## 8. How memory allocation works?
 The managed heap (defined in the previous question) maintains a pointer to the address where the next object in the heap will be allocated. Initially, this pointer is set to the managed heap's base address. All reference types are allocated on the managed heap.  
