@@ -17,7 +17,7 @@ However, it is important to note that once you do this, when the code passes the
 ## 5. What is automatic memory management (AMM)? Mention a few of its advantages.
 It is a service provided by CLR's GC during the [Managed Execution](https://docs.microsoft.com/en-us/dotnet/standard/managed-execution-process) where GC manages the allocation and release of memory for an application.  
 
-Its advantages -
+Its advantages →  
 - Frees developers from having to manually release memory.
 - Allocates objects on the managed heap efficiently.
 - Reclaims objects that are no longer being used, clears their memory, and keeps the memory available for future allocations. Managed objects automatically get clean content to start with, so their constructors don't have to initialize every data field.
@@ -25,15 +25,14 @@ Its advantages -
 
 ## 7. What is Managed Heap / Virtual Address Space?
 When a new process is initialized, the CLR reserves a contiguous region of address space for this process, this reserved address space is called the managed heap.  
-Fundamentals of memory-
+Fundamentals of memory →  
 - By default, on 32-bit computers, each process has a 2-GB user-mode managed heap.
 - As an application developer, you work only with managed heap and never manipulate physical memory directly.
 - GC allocates and frees virtual memory for you on the managed heap.
 - Virtual memory can be in 3 states-
-    - **Free -** _Block of memory has no references to it and is available for allocation._
-    - **Reserved -** _Block of memory is available for your use and cannot be used for any other allocation request. However, you cannot store data to this memory block until it is committed._
-    - **Committed -** _Block of memory is assigned to physical storage._
-- Managed heap can get fragmented, meaning that there are free blocks, also known as holes, in the managed heap. When a virtual memory allocation is requested, the GC has to find a single free block that is large enough to satisfy that allocation request. Even if you have 2 GB of free space, an allocation that requires 2 GB will be unsuccessful unless all of that free space is in a single address block.
+    - **Free →** _Block of memory has no references to it and is available for allocation._
+    - **Reserved →** _Block of memory is available for your use and cannot be used for any other allocation request. However, you cannot store data to this memory block until it is committed._
+    - **Committed →** _Block of memory is assigned to physical storage._
 
 ## 8. How memory allocation works?
 When a new process is initialized, the runtime creates a managed heap (defined in the previous question). This managed heap maintains a pointer to the address where the next object in the heap will be allocated. Initially, this pointer is set to the managed heap's base address. All reference types are allocated on the managed heap.  
@@ -46,7 +45,7 @@ To improve performance, the runtime allocates memory for large objects in a sepa
 Managed Heap memory allocation is faster then the unmanaged memory allocation, because the CLR allocates memory for an object by adding a value to a pointer, it is almost as fast as allocating memory from the stack. In addition, because new objects that are allocated consecutively are stored contiguously in the managed heap, an application can access the objects very quickly.
 
 ## 10. What is an application's root and what does it contains?
-An application's root is a storage location maintained by **Just-in-time (JIT)** compiler and **CLR**. It either containing null or a reference to an object on the managed heap of the application. If it contains a reference than that reference can fall into any of the following categories -
+An application's root is a storage location maintained by **Just-in-time (JIT)** compiler and **CLR**. It either containing null or a reference to an object on the managed heap of the application. If it contains a reference than that reference can fall into any of the following categories →  
 - References to global objects (though these are not allowed in C#, CIL code does permit allocation of global objects)
 - References to any static objects/static fields
 - References to local objects within an application's code base
@@ -95,15 +94,15 @@ F → Free VAS
 | 🟦 | 🟦 | 🟦 | 🟦 | 🟦 | 🟦 | 🟦 | 🟦 | | | | | | |  
                                                         🔺 Managed heap's pointer
 
-## 13. When does garbage collection occurs?
+## 14. When does garbage collection occurs?
 The **GC's optimizing engine** determines the best time to perform a collection based on the allocations made.  
-Garbage collection occurs when one of the following condition is true-
+Garbage collection occurs when one of the following condition is true →  
 - The system has low physical memory - this is detected by the low memory notification from the OS.
 - The memory that's used by allocated objects on the managed heap surpasses an acceptable threshold. This threshold is continuously adjusted as the process runs.
 - When `GC.Collect` method is called. In almost all cases, you don't have to call this method, because the GC runs continuously. It is primarily used for unique situations and testing.
 
 ***
 
-### Unanswered Questions
+## Unanswered Questions
 1. Is IL generated for managed code only?
 2. Is code written in the unsafe context managed or unmanaged?
