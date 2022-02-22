@@ -2,11 +2,12 @@
 
 ## .NET
 
-1. Performance
-    1. Memory Management
-        1. Managed Code & Automatic Memory Management
-        3. Cleanup Unmanaged Resources
-        4. Garbage Collection
+1. Memory Management
+    1. Managed, Unmanaged & IL code
+    2. Garbage Collection
+    3. Cleanup Unmanaged Resources
+2. Generic Types
+
 
 ## ASP.NET
 
