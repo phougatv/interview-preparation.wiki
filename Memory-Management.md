@@ -36,14 +36,12 @@ Fundamentals of memory-
 - Managed heap can get fragmented, meaning that there are free blocks, also known as holes, in the managed heap. When a virtual memory allocation is requested, the GC has to find a single free block that is large enough to satisfy that allocation request. Even if you have 2 GB of free space, an allocation that requires 2 GB will be unsuccessful unless all of that free space is in a single address block.
 
 ## 8. How memory allocation works?
-The managed heap (defined in the previous question) maintains a pointer to the address where the next object in the heap will be allocated. Initially, this pointer is set to the managed heap's base address. All reference types are allocated on the managed heap.  
+When a new process is initialized, the runtime creates a managed heap (defined in the previous question). This managed heap maintains a pointer to the address where the next object in the heap will be allocated. Initially, this pointer is set to the managed heap's base address. All reference types are allocated on the managed heap.  
 
 When an application creates the first reference type, memory is allocated for the type at the base address of the managed heap. When the application creates next object, the GC allocates memory for it in the address space immediately following the first object. As long as the space is available on the managed heap, the GC continues to allocate memory for new objects in this manner.  
 
 ## 9. Which is faster, managed heap memory allocation or unmanaged memory allocation and why?
-Managed Heap memory allocation is faster then the unmanaged memory allocation, because the CLR allocates memory for an object by adding a value to a pointer, it is almost as fast as allocating memory from the stack.  
-
-In addition, because new objects that are allocated consecutively are stored contiguously in the managed heap, an application can access the objects very quickly.
+Managed Heap memory allocation is faster then the unmanaged memory allocation, because the CLR allocates memory for an object by adding a value to a pointer, it is almost as fast as allocating memory from the stack. In addition, because new objects that are allocated consecutively are stored contiguously in the managed heap, an application can access the objects very quickly.
 
 ## 10. What is an application's root and what does it contains?
 An application's root is a storage location maintained by **Just-in-time (JIT)** compiler and **CLR**. It either containing null or a reference to an object on the managed heap of the application. If it contains a reference than that reference can fall into any of the following categories -
