@@ -16,6 +16,10 @@
 5. [The large object heap on Windows systems](https://docs.microsoft.com/en-us/dotnet/standard/garbage-collection/large-object-heap)
 6. [How to Implement IDisposable and Finalizers: 3 Easy Rules](https://blog.stephencleary.com/2009/08/how-to-implement-idisposable-and.html)
 7. [IDisposable, Done Right](https://lostechies.com/chrispatterson/2012/11/29/idisposable-done-right/)
+8. The Stack Is An Implementation Detail
+    - [Part One](https://ericlippert.com/2009/04/27/the-stack-is-an-implementation-detail-part-one/)
+    - [Part Two](https://ericlippert.com/2009/05/04/the-stack-is-an-implementation-detail-part-two/)
+9.
 
 ## REST
 #### _References_
