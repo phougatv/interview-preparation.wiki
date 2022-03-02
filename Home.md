@@ -16,10 +16,10 @@
 5. [The large object heap on Windows systems](https://docs.microsoft.com/en-us/dotnet/standard/garbage-collection/large-object-heap)
 6. [How to Implement IDisposable and Finalizers: 3 Easy Rules](https://blog.stephencleary.com/2009/08/how-to-implement-idisposable-and.html)
 7. [IDisposable, Done Right](https://lostechies.com/chrispatterson/2012/11/29/idisposable-done-right/)
-8. The Stack Is An Implementation Detail
+8. [References are not addresses](https://docs.microsoft.com/en-us/archive/blogs/ericlippert/references-are-not-addresses)
+9. The Stack Is An Implementation Detail
     - [Part One](https://ericlippert.com/2009/04/27/the-stack-is-an-implementation-detail-part-one/)
     - [Part Two](https://ericlippert.com/2009/05/04/the-stack-is-an-implementation-detail-part-two/)
-9.
 
 ## REST
 #### _References_
@@ -33,7 +33,10 @@
 
 ## ASP.NET
 
+#### _References_
 1. The Little ASP.NET Core Book → [PDF](https://s3.amazonaws.com/recaffeinate-files/LittleAspNetCoreBook.pdf), [GitBook](https://nbarbettini.gitbooks.io/little-asp-net-core-book/content/)
+2. [Advanced techniques around ASP.NET Core Users and their claims](https://www.thereformedprogrammer.net/advanced-techniques-around-asp-net-core-users-and-their-claims/)
+
 
 ## Entity Framework
 
