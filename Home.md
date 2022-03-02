@@ -2,11 +2,10 @@
 
 ## .NET
 
-1. Memory Management
+1. Memory Management → [References](https://github.com/phougatv/interview-preparation/wiki/Memory-Management-References)
     1. [Managed Unmanaged & IL code](https://github.com/phougatv/interview-preparation/wiki/Managed-Unmanaged-&-IL-Code)
     2. [Garbage Collection](https://github.com/phougatv/interview-preparation/wiki/Garbage-Collection)
     3. [Cleanup Unmanaged Resources](https://github.com/phougatv/interview-preparation/wiki/Cleanup-Unmanaged-Resources)
-    4. [References](https://github.com/phougatv/interview-preparation/wiki/Memory-Management-References)
 2. Generic Types
 
 ## REST
