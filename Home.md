@@ -22,6 +22,7 @@
     - [Part One](https://ericlippert.com/2009/04/27/the-stack-is-an-implementation-detail-part-one/)
     - [Part Two](https://ericlippert.com/2009/05/04/the-stack-is-an-implementation-detail-part-two/)
 11. [How to use a SafeHandle instead of implementing a finalizer?](https://blog.benoitblanchon.fr/safehandle/)
+12. [SafeHandle class](https://docs.microsoft.com/en-us/dotnet/api/system.runtime.interopservices.safehandle?redirectedfrom=MSDN&view=net-6.0)
 
 ## REST
 #### _References_
