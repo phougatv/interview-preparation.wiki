@@ -21,4 +21,40 @@ It means that the resource deallocation occurs at an indeterminate time and dest
 - Dangerous: if finalizer throws an exception, it is considered fatal and will crash the whole application.
 - It becomes much more difficult to write reliable software.
 
-##
+## How to clean up managed and unmanaged resources by implementing IDisposable?  
+By implementing the [Dispose Pattern](https://docs.microsoft.com/en-us/dotnet/standard/garbage-collection/implementing-dispose)  
+```
+public class A : IDisposable
+{
+    private Boolean _disposed = false;  //A check for GC to know if the object of A is already disposed
+
+    public void Dispose()
+    {
+        Dispose(true);
+        GC.SuppressFinalize(this);
+    }
+
+    ~DisposableClass()
+    {
+        //To avoid performing the release of managed resources when GC calls this finalizer.
+        //If set true will try to release of managed resources, and if those resources have been already release, the app may crash.
+        Dispose(false);
+    }
+
+    protected virtual void Dispose(bool isCalledFromDispose)
+    {
+        if (_disposed)
+            return;
+
+        if (isCalledFromDispose)
+        {
+            // free managed objects that implement IDisposable only
+        }
+
+        // release any unmanaged objects
+        // set the large object references to null
+
+        _disposed = true;
+    }
+}
+```
