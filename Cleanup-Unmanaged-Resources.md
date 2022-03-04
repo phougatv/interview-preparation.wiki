@@ -1,5 +1,5 @@
 ## What are different type of resource deallocation?
-The are 2 types of resource deallocation→
+The are 2 types of resource deallocation →
 - Deterministic Resource Deallocation
 - Indeterministic Resource Deallocation
 
@@ -19,5 +19,6 @@ It means that the resource deallocation occurs at an indeterminate time and dest
 - Indeterministic: Finalizers are executed by the GC on a dedicated thread. The GC decides when to run them. If a reference is kept to the object, it is possible that the finalizer will not be executed until you exit the application.
 - Overhead: unless the finalizer is suppressed, the GC has some todo with the objects to destroy.
 - Dangerous: if finalizer throws an exception, it is considered fatal and will crash the whole application.
+- It becomes much more difficult to write reliable software.
 
 ##
