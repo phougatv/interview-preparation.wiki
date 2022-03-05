@@ -65,3 +65,4 @@ public class A : IDisposable
 ```  
 
 ## What is the best approach to cleanup managed (that implements `IDisposable`)/unmanaged resources?
+The best approach to cleanup managed/unmanaged resources is to follow the deterministic resource cleanup approach.
