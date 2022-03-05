@@ -38,7 +38,7 @@ public class A : IDisposable
         GC.SuppressFinalize(this);
     }
 
-    // This is redundant as per the following - [link](https://github.com/dotnet/runtime/issues/16028).
+    // This is redundant as per the following - https://github.com/dotnet/runtime/issues/16028.
     ~DisposableClass()
     {
         //To avoid performing the release of managed resources when GC calls this finalizer.
