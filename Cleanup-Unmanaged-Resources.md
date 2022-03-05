@@ -62,4 +62,6 @@ public class A : IDisposable
         _disposed = true;
     }
 }
-```
+```  
+
+## What is the best approach to cleanup managed (that implements `IDisposable`)/unmanaged resources?
