@@ -20,6 +20,10 @@ It means that the resource deallocation occurs at an indeterminate time and dest
 - Overhead: unless the finalizer is suppressed, the GC has some todo with the objects to destroy.
 - Dangerous: if finalizer throws an exception, it is considered fatal and will crash the whole application.
 - It becomes much more difficult to write reliable software.
+- Finalizer does not work in .NET Core / .NET 5.0+ anymore -
+    - [Finalizer does not work in .NET Core](https://stackoverflow.com/questions/44732234/why-does-the-finalize-destructor-example-not-work-in-net-core)
+    - [Spec shouldn't promise that finalizers run on application termination](https://github.com/dotnet/csharpstandard/issues/291)
+    - [API review: During shutdown, revisit finalization and provide a way to clean up resources](https://github.com/dotnet/runtime/issues/16028)
 
 ## How to clean up managed and unmanaged resources by implementing IDisposable?  
 By implementing the [Dispose Pattern](https://docs.microsoft.com/en-us/dotnet/standard/garbage-collection/implementing-dispose)  
@@ -34,6 +38,7 @@ public class A : IDisposable
         GC.SuppressFinalize(this);
     }
 
+    // This is redundant as per the following - [link](https://github.com/dotnet/runtime/issues/16028).
     ~DisposableClass()
     {
         //To avoid performing the release of managed resources when GC calls this finalizer.
