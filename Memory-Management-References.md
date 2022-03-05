@@ -7,8 +7,9 @@
 7. [How to Implement IDisposable and Finalizers: 3 Easy Rules](https://blog.stephencleary.com/2009/08/how-to-implement-idisposable-and.html)
 8. [IDisposable, Done Right](https://lostechies.com/chrispatterson/2012/11/29/idisposable-done-right/)
 9. [References are not addresses](https://docs.microsoft.com/en-us/archive/blogs/ericlippert/references-are-not-addresses)
-10. The Stack Is An Implementation Detail
+10. [The Black Box of .NET](https://dave-black.blogspot.com/2011/03/how-do-you-properly-implement.html)
+11. The Stack Is An Implementation Detail
     - [Part One](https://ericlippert.com/2009/04/27/the-stack-is-an-implementation-detail-part-one/)
     - [Part Two](https://ericlippert.com/2009/05/04/the-stack-is-an-implementation-detail-part-two/)
-11. [How to use a SafeHandle instead of implementing a finalizer?](https://blog.benoitblanchon.fr/safehandle/)
-12. [SafeHandle class](https://docs.microsoft.com/en-us/dotnet/api/system.runtime.interopservices.safehandle?redirectedfrom=MSDN&view=net-6.0)
+12. [How to use a SafeHandle instead of implementing a finalizer?](https://blog.benoitblanchon.fr/safehandle/)
+13. [SafeHandle class](https://docs.microsoft.com/en-us/dotnet/api/system.runtime.interopservices.safehandle?redirectedfrom=MSDN&view=net-6.0)
