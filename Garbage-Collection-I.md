@@ -112,3 +112,6 @@ Objects in generation 2 that survive a collection remain in generation 2 until t
 If newly created objects are large objects (have a size greater than or equal to 85,000 bytes), then they go on the LOH, which also referred as the _Generation 3_. Generation 3 is a physical generation that's logically collected as part of generation 2.  
 
 Garbage collections occur on specific generations as conditions warrant. **Collecting a generation means collecting objects in that generation and all its younger generations**. A generation 2 collection is also know as a **Full Garbage Collection**, because it reclaims objects in all generations (that is, all objects in the managed heap).
+
+## 11. Explain survival and promotions?  
+Objects that are not reclaimed in a garbage collection are known as survivors and are promoted to the next generation →
