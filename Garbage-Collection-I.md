@@ -114,4 +114,13 @@ If newly created objects are large objects (have a size greater than or equal to
 Garbage collections occur on specific generations as conditions warrant. **Collecting a generation means collecting objects in that generation and all its younger generations**. A generation 2 collection is also know as a **Full Garbage Collection**, because it reclaims objects in all generations (that is, all objects in the managed heap).
 
 ## 11. Explain survival and promotions?  
-Objects that are not reclaimed in a garbage collection are known as survivors and are promoted to the next generation →
+Objects that are not reclaimed in a garbage collection are known as **survivors** and are promoted to the next generation →
+- Objects that survive a generation 0 garbage collection are promoted to generation 1.
+- Objects that survive a generation 1 garbage collection are promoted to generation 2.
+- Objects that survive a generation 2 garbage collection remain in generation 2.  
+
+When the garbage collector detects that the survival rate is high in a generation, it increases the threshold of allocations for that generation. The next collection gets a substantial size of reclaimed memory.  
+
+The CLR continually balances two priorities →
+- Not letting an application's working set get too large by delaying garbage collection.
+- Not letting the garbage collection run too frequently.
