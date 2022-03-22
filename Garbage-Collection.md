@@ -79,7 +79,7 @@ F → Free VAS
 | 🟦 | 🟦 | 🟦 | 🟦 | 🟦 | 🟦 | 🟦 | 🟦 | | | | | | |  
                                                         🔺 Managed heap's pointer
 
-## 9. When does garbage collection occurs?
+## 9. When does garbage collection occurs? OR What are the conditions for a garbage collection?
 The **GC's optimizing engine** determines the best time to perform a collection based on the allocations made.  
 Garbage collection occurs when one of the following condition is true →  
 - The system has low physical memory - this is detected by the low memory notification from the OS.
