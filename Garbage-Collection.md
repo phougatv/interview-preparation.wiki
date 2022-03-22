@@ -1,4 +1,4 @@
-## 1. What is automatic memory management (AMM)? Mention a few of its advantages.
+## 1. What is automatic memory management (AMM)? Mention few of its advantages.
 It is a service provided by CLR's GC during the [Managed Execution](https://docs.microsoft.com/en-us/dotnet/standard/managed-execution-process) where GC manages the allocation and release of memory for an application.  
 
 ### Advantages →  
