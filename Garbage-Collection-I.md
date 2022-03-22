@@ -32,6 +32,7 @@ Managed Heap memory allocation is faster then the unmanaged memory allocation, b
 ## 5. What is an application's root and what does it contains?
 An application's root is a storage location maintained by **Just-in-time (JIT)** compiler and **CLR**. It either containing null or a reference to an object on the managed heap of the application. If it contains a reference than that reference can fall into any of the following categories →  
 - References to global objects (though these are not allowed in C#, CIL code does permit allocation of global objects)
+- References to Garbage collection handles
 - References to any static objects/static fields
 - References to local objects within an application's code base
 - References to object parameters passed into a method
@@ -79,7 +80,7 @@ F → Free VAS
 | 🟦 | 🟦 | 🟦 | 🟦 | 🟦 | 🟦 | 🟦 | 🟦 | | | | | | |  
                                                         🔺 Managed heap's pointer
 
-## 9. When does garbage collection occurs? OR What are the conditions for a garbage collection?
+## 9. When does garbage collection occurs OR What are the conditions for a garbage collection?
 The **GC's optimizing engine** determines the best time to perform a collection based on the allocations made.  
 Garbage collection occurs when one of the following condition is true →  
 - The system has low physical memory - this is detected by the low memory notification from the OS.
