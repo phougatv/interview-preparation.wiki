@@ -95,17 +95,17 @@ The **GC algorithm** is based on several considerations →
 
 Garbage collection primarily occurs with the reclamation of short-lived objects. To optimize the performance of GC, the managed heap is divided into 3 generations, 0, 1, and 2, so it can handle long-lived and short-lived objects separately. The GC stores newly created objects in generation 0. Objects created early in the application's lifetime that survive collections are promoted and stored in generations 1 and 2 respectively. Because it is faster to compact a portion of the managed heap than the entire heap, this scheme allows the GC to release the memory in a specific generation rather than release the memory for the entire managed heap each time it performs a collection.  
 
-- **Generation 0**  
+- **Generation 0 →**  
 This is the youngest generation and contains short-lived objects. An example of a short-lived object is a temporary variable. Garbage collection occurs most frequently in this generation.  
 Newly allocated objects form a new generation of objects and are implicitly generation 0 collections. Most objects are reclaimed for garbage collection in generation 0 and don't survive to the next generation.  
 If an application attempts to create a new object when generation 0 is full, the GC performs a collection in an attempt to free address space for the object. The garbage collector starts by examining the objects in generation 0 rather than all objects in the managed heap. A collection of generation 0 alone often reclaims enough memory to enable the application to continue creating new objects.  
 
-- **Generation 1**  
+- **Generation 1 →**  
 This contains short-lived objects and serves as a buffer between short-lived objects and long-lived objects.  
 After GC performs a collection of generation 0, it compacts the memory for the reachable objects and promotes them to generation 1. Because objects that survive collections tend to have longer lifetimes, it makes sense to promote them to a higher generation. The GC doesn't have to reexamine the objects in generations 1 and 2 each time it performs a collection of generation 0.  
 If a collection of generation 0 does not reclaim enough memory for the application to create a new object, the GC can perform a collection of generation 1, then generation 2. Objects in generation 1 that survive collections are promoted to generation 2.
 
-- **Generation 2**  
+- **Generation 2 →**  
 This contains long-lived objects. An example of a long-lived object is a static data that is live for the duration of the process.  
 Objects in generation 2 that survive a collection remain in generation 2 until they are determined to be unreachable in a future collection.  
 
