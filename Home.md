@@ -10,7 +10,7 @@
     - [_References_](https://github.com/phougatv/interview-preparation/wiki/References-Memory-Management)
   </details>  
 
-- [Generic Types]()
+- [Generic Types](https://github.com/phougatv/interview-preparation/wiki/Generic-Types)
 
 ## REST ([_ref_](https://github.com/phougatv/interview-preparation/wiki/References-REST))  
 
