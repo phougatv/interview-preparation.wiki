@@ -7,10 +7,20 @@
     - [Managed, Unmanaged & IL code](https://github.com/phougatv/interview-preparation/wiki/Managed,-Unmanaged-&-IL-Code)
     - [Garbage Collection](https://github.com/phougatv/interview-preparation/wiki/Garbage-Collection)
     - [Cleanup Unmanaged Resources](https://github.com/phougatv/interview-preparation/wiki/Cleanup-Unmanaged-Resources)
-    - [_References_](https://github.com/phougatv/interview-preparation/wiki/References-Memory-Management)
+    - [_References_](https://github.com/phougatv/interview-preparation/wiki/Memory-Management-References)
   </details>  
 
-- [Generic Types](https://github.com/phougatv/interview-preparation/wiki/Generic-Types)
+- <details>
+    <summary>Fundamental Coding Components</summary>  
+
+    - [Base Types Overview]()
+    - [Generic Types](https://github.com/phougatv/interview-preparation/wiki/Generic-Types)
+    - [Collections and Data Structures](https://github.com/phougatv/interview-preparation/wiki/Collections-and-Data-Structures)
+    - [Delegates and Lambdas](https://github.com/phougatv/interview-preparation/wiki/Delegates-and-Lambdas)
+    - [Events]()
+    - [Exceptions]()
+    - [_References_](https://github.com/phougatv/interview-preparation/wiki/Fundamental-Coding-Components-References)
+  </details>  
 
 ## REST ([_ref_](https://github.com/phougatv/interview-preparation/wiki/References-REST))  
 
