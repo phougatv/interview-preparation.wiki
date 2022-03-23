@@ -5,9 +5,8 @@
 
 1. Memory Management ([_ref_](https://github.com/phougatv/interview-preparation/wiki/References-Memory-Management)) →
     1. [Managed, Unmanaged & IL code](https://github.com/phougatv/interview-preparation/wiki/Managed,-Unmanaged-&-IL-Code)
-    2. [Garbage Collection I](https://github.com/phougatv/interview-preparation/wiki/Garbage-Collection-I)
-    3. [Garbage Collection II](https://github.com/phougatv/interview-preparation/wiki/Garbage-Collection-II)
-    4. [Cleanup Unmanaged Resources](https://github.com/phougatv/interview-preparation/wiki/Cleanup-Unmanaged-Resources)
+    2. [Garbage Collection](https://github.com/phougatv/interview-preparation/wiki/Garbage-Collection)
+    3. [Cleanup Unmanaged Resources](https://github.com/phougatv/interview-preparation/wiki/Cleanup-Unmanaged-Resources)
 2. Generic Types
 
 ## REST ([_ref_](https://github.com/phougatv/interview-preparation/wiki/References-REST))  
