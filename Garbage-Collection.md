@@ -136,4 +136,25 @@ When the garbage collector detects that the survival rate is high in a generatio
 
 The CLR continually balances two priorities →
 - Not letting an application's working set get too large by delaying garbage collection.
-- Not letting the garbage collection run too frequently.
+- Not letting the garbage collection run too frequently.  
+
+## 12. What is large objects, small objects, large object heap and small object heap?
+The .NET GC divides objects up into small and large objects. When object is large some attributes with it become more significant that if the object is small. For instance, compacting it (meaning copying the memory elsewhere on the heap), is expensive.  
+
+A managed heap is a chunk of memory that the GC reserves from the OS (via calling `VirtualAlloc`) on behalf of managed code. When the CLR gets loaded 2 initial heap segments gets allocated → _one for small objects_ and _one for large objects_ which will be referred to as SOH (small object heap) and LOH (large object heap) respectively.  
+
+The allocation request are then fulfilled by allocating memory to the managed object on the managed heap segment. If the requested size by an object is < 85,000 bytes it will be placed on SOH segment; otherwise it will be placed on LOH segment.
+
+- **Large object →**  
+When an object has a size >= 85,000 bytes or more it is considered as large object.  
+
+- **Small object →**
+When an object has a size < 85,000 bytes it is considered as small object.  
+
+- **Large Object Heap →**  
+An object is placed on the LOH if it is a large object. During garbage collection on LOH, the compaction is expensive, so GC choose to sweep them, meaning making a free list out of dead objects that can be re-used later to fulfill large object allocation request. Adjacent dead objects are made into 1 free object.  
+An important thing to keep in mind is that even though today GC don’t compact LOH, but it might in future. So if you allocate large objects and want to make sure that they don’t move you should still pin them
+
+- **Small Object Heap →**  
+An object is placed on the SOH if it is a small object. The generation collection by GC is performed on SOH. The user code can only allocate on SOH in generation 0 or on LOH (for large objects).  
+Only GC can allocate objects in generation 1 (by promoting survivors from generation 0) and generation 2 (by promoting survivors from generation 1 and 2).
