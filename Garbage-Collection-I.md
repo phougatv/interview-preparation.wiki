@@ -2,7 +2,8 @@
 - Live Objects → Reachable Objects
 - Dead Objects → Unreachable Objects  
 - Managed Heap → Virtual Address Space
-- LOH → Large Object Heap
+- LOH → Large Object Heap  
+- SOH → Small Object Heap  
 
 ## 1. What is automatic memory management (AMM)? Mention few of its advantages.
 It is a service provided by CLR's GC during the [Managed Execution](https://docs.microsoft.com/en-us/dotnet/standard/managed-execution-process) where GC manages the allocation and release of memory for an application.  
