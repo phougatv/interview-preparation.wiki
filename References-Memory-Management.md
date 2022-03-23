@@ -13,4 +13,5 @@
     - [Part Two](https://ericlippert.com/2009/05/04/the-stack-is-an-implementation-detail-part-two/)
 12. [What happens if I don't call Dispose?](https://stackoverflow.com/questions/4267729/what-happens-if-i-dont-call-dispose-on-the-pen-object#answer-5555243)
 13. [How to use a SafeHandle instead of implementing a finalizer?](https://blog.benoitblanchon.fr/safehandle/)
-13. [SafeHandle class](https://docs.microsoft.com/en-us/dotnet/api/system.runtime.interopservices.safehandle?redirectedfrom=MSDN&view=net-6.04
+14. [SafeHandle class](https://docs.microsoft.com/en-us/dotnet/api/system.runtime.interopservices.safehandle?redirectedfrom=MSDN&view=net-6.04)
+15. [Large Object Heap Uncovered (an old MSDN article)](https://devblogs.microsoft.com/dotnet/large-object-heap-uncovered-from-an-old-msdn-article/)
