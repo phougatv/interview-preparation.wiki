@@ -138,7 +138,7 @@ The CLR continually balances two priorities →
 - Not letting an application's working set get too large by delaying garbage collection.
 - Not letting the garbage collection run too frequently.  
 
-## 12. What is large objects, small objects, large object heap and small object heap?
+## 12. What is large object, small object, large object heap and small object heap?
 The .NET GC divides objects up into small and large objects. When object is large some attributes with it become more significant that if the object is small. For instance, compacting it (meaning copying the memory elsewhere on the heap), is expensive.  
 
 A managed heap is a chunk of memory that the GC reserves from the OS (via calling `VirtualAlloc`) on behalf of managed code. When the CLR gets loaded 2 initial heap segments gets allocated → _one for small objects_ and _one for large objects_ which will be referred to as SOH (small object heap) and LOH (large object heap) respectively.  
