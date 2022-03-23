@@ -49,9 +49,16 @@ An application's root is a storage location maintained by **Just-in-time (JIT)**
 
 ## 6. How does the GC determines which objects are not needed while releasing memory?
 By examining the application's active roots (explained in previous question). Every application has a set of roots maintained by **CLR**, each root either refers to an object on the managed heap or is set to null. The GC asks the CLR for the list of these roots, using this list, GC creates a graph that contains all the objects that are reachable from the roots.  
-Objects that are not in the graph are not reachable from the application's roots, are called **unreachable objects**.
+Objects that are not in the graph are not reachable from the application's roots, are called **unreachable objects**.  
 
-## 7. How does GC performs garbage collection OR What happens during a garbage collection?
+## 7. When does garbage collection occurs OR What are the conditions for a garbage collection?
+The **GC's optimizing engine** determines the best time to perform a collection based on the allocations made.  
+Garbage collection occurs when one of the following condition is true →  
+- The system has low physical memory - this is detected by the low memory notification from the OS.
+- The memory that's used by allocated objects on the managed heap surpasses an acceptable threshold. This threshold is continuously adjusted as the process runs.
+- When `GC.Collect` method is called. In almost all cases, you don't have to call this method, because the GC runs continuously. It is primarily used for unique situations and testing.  
+
+## 8. How does GC performs garbage collection OR What happens during a garbage collection?
 The process of releasing memory is called garbage collection.  
 - A marking phase that finds and creates a list of all live objects.
 - A relocating phase that updates the references to the objects that will be compacted.
@@ -63,7 +70,7 @@ In addition LOH is automatically compacted when a hard limit is set by specifyin
 - During the collection, the GC examines the managed heap, looking for the blocks of address space occupied by unreachable objects. As it discovers each unreachable object, it uses a memory-copying function to compact the reachable objects in memory, freeing up the blocks of managed heap allocated to unreachable objects.
 - Upon successful memory compaction, the GC makes the necessary pointer corrections so that the application's roots point to the object in their new locations. It also positions the managed heap's pointer after the last reachable object.
 
-## 8. Why does GC performs memory compaction?
+## 9. Why does GC performs memory compaction?
 ### In short →
 Because without memory compaction, managed heap can get fragmented. This means that there are free blocks, also known as holes, on the managed heap. When a virtual memory allocation is requested, the GC has to find a single free block that is large enough to satisfy that allocation request. Even if you have 2 GB of free space, an allocation that requires 2 GB will be unsuccessful unless all of that free space is in a single address block.  
 
@@ -91,14 +98,7 @@ F → Free VAS
 | O | O | O | O | O | O | O | O | F | F | F | F | F | F |  
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |  
 | 🟦 | 🟦 | 🟦 | 🟦 | 🟦 | 🟦 | 🟦 | 🟦 | | | | | | |  
-                                                        🔺 Managed heap's pointer
-
-## 9. When does garbage collection occurs OR What are the conditions for a garbage collection?
-The **GC's optimizing engine** determines the best time to perform a collection based on the allocations made.  
-Garbage collection occurs when one of the following condition is true →  
-- The system has low physical memory - this is detected by the low memory notification from the OS.
-- The memory that's used by allocated objects on the managed heap surpasses an acceptable threshold. This threshold is continuously adjusted as the process runs.
-- When `GC.Collect` method is called. In almost all cases, you don't have to call this method, because the GC runs continuously. It is primarily used for unique situations and testing.
+                                                        🔺 Managed heap's pointer  
 
 ## 10. Explain GC generations?
 The **GC algorithm** is based on several considerations →
