@@ -1,3 +1,9 @@
+## Vocabulary
+- Live Objects → Reachable Objects
+- Dead Objects → Unreachable Objects  
+- Managed Heap → Virtual Address Space
+- LOH → Large Object Heap
+
 ## 1. What is automatic memory management (AMM)? Mention few of its advantages.
 It is a service provided by CLR's GC during the [Managed Execution](https://docs.microsoft.com/en-us/dotnet/standard/managed-execution-process) where GC manages the allocation and release of memory for an application.  
 
@@ -44,9 +50,15 @@ An application's root is a storage location maintained by **Just-in-time (JIT)**
 By examining the application's active roots (explained in previous question). Every application has a set of roots maintained by **CLR**, each root either refers to an object on the managed heap or is set to null. The GC asks the CLR for the list of these roots, using this list, GC creates a graph that contains all the objects that are reachable from the roots.  
 Objects that are not in the graph are not reachable from the application's roots, are called **unreachable objects**.
 
-## 7. How does GC performs garbage collection?
-- The process of releasing memory is called garbage collection.
-- GC upon determining the reachable objects considers unreachable objects garbage and releases memory allocated for them.
+## 7. How does GC performs garbage collection OR What happens during a garbage collection?
+The process of releasing memory is called garbage collection.  
+- A marking phase that finds and creates a list of all live objects.
+- A relocating phase that updates the references to the objects that will be compacted.
+- A compacting phase that reclaims the space occupied by the dead objects and compacts the surviving objects. The compacting phase moves objects that have survived a garbage collection toward the older end of the segment.  
+Ordinarily, the LOH is not compacted, because copying large objects imposes a performance penalty. However, it can be done on-demand by using by using `GCSettings.LargeObjectHeapCompactionMode` property to compact the LOH.  
+In addition LOH is automatically compacted when a hard limit is set by specifying either →  
+    - A memory limit on a container.
+    - The `GCHeapHardLimit` or `GCHeapHardLimitPercent` runtime configuration options.  
 - During the collection, the GC examines the managed heap, looking for the blocks of address space occupied by unreachable objects. As it discovers each unreachable object, it uses a memory-copying function to compact the reachable objects in memory, freeing up the blocks of managed heap allocated to unreachable objects.
 - Upon successful memory compaction, the GC makes the necessary pointer corrections so that the application's roots point to the object in their new locations. It also positions the managed heap's pointer after the last reachable object.
 
