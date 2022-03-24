@@ -82,36 +82,43 @@ _A method is generic only if it has its own list of type parameters_.
 </details>
 
 ## What are the advantages and disadvantages of generics?
-- <details>
+<details>
     <summary><b>Advantages</b></summary>
 
-    - _Type Safety_ →  
-        Generics shifts the burden of type-safety from you to the compiler. There is no need to write code to test for the correct data- 
-        type because it is enforced at the compile-time. The need for type-casting and the possibility of run-time errors are reduced.
+- _Type Safety_ →  
+    Generics shifts the burden of type-safety from you to the compiler. There is no need to write code to test for the correct data-type because it is     
+    enforced at the compile-time. The need for type-casting and the possibility of run-time errors are reduced.
 
-    - _Increased Code Reusability_ →  
-        There is no need to inherit from a base type and override members, the `List<T>` is ready for immediate use. For example, one can 
-        create a list of strings or even integers with the following declaration:
-        ```
-        var integers = new List<int>();    // list of type int
-        var strings = new List<string>();  // list of type string
-        ```
+- _Increased Code Reusability_ →  
+    There is no need to inherit from a base type and override members, the `List<T>` is ready for immediate use. For example, one can create a list of         
+    strings or even integers with the following declaration:
+    ```
+    var integers = new List<int>();    // list of type int
+    var strings = new List<string>();  // list of type string
+    ```
 
-    - _Better Performance_ →  
-        Generic collection types generally perform better for storing and manipulating value types because there is no need to box the 
-        value types.
+- _Better Performance_ →  
+    Generic collection types generally perform better for storing and manipulating value types because there is no need to box the value types.
 
-    - _Generic Delegates enable Type-Safe Callback_ →  
-       Generic Delegates enable Type-Safe Callback without the need to create multiple delegate classes. For example, the [`Predicate<T>`](https://docs.microsoft.com/en-us/dotnet/api/system.predicate-1) generic delegate allows you to create a method that implements your own search criteria for a particular type and to use your method with methods of the [`Array`](https://docs.microsoft.com/en-us/dotnet/api/system.array) type such as [`Find`](https://docs.microsoft.com/en-us/dotnet/api/system.array.find), [`FindLast`](https://docs.microsoft.com/en-us/dotnet/api/system.array.findlast), and [`FindAll`](https://docs.microsoft.com/en-us/dotnet/api/system.array.findall).
+- _Generic Delegates enable Type-Safe Callback_ →  
+    Generic Delegates enable Type-Safe Callback without the need to create multiple delegate classes. For example, the [`Predicate<T>`](https://docs.microsoft.com/en-us/dotnet/api/system.predicate-1) generic delegate allows you to create a method that implements your own search criteria for a particular type and to use your method with methods of the [`Array`](https://docs.microsoft.com/en-us/dotnet/api/system.array) type such as [`Find`](https://docs.microsoft.com/en-us/dotnet/api/system.array.find), [`FindLast`](https://docs.microsoft.com/en-us/dotnet/api/system.array.findlast), and [`FindAll`](https://docs.microsoft.com/en-us/dotnet/api/system.array.findall).
 
-    - _Generics streamline dynamically generated code_ →  
-        When you use generics with dynamically generated code you do not need to generate the type. This increases the number of scenarios 
-        in which you can use lightweight dynamic methods instead of generating entire assemblies.
+- _Generics streamline dynamically generated code_ →  
+    When you use generics with dynamically generated code you do not need to generate the type. This increases the number of scenarios in which you can use lightweight dynamic methods instead of generating entire assemblies.
 
-        For more information, see [How to: Define and Execute Dynamic Methods](https://docs.microsoft.com/en-us/dotnet/framework/reflection-and-codedom/how-to-define-and-execute-dynamic-methods) and [DynamicMethod](https://docs.microsoft.com/en-us/dotnet/api/system.reflection.emit.dynamicmethod)
+    For more information, see [How to: Define and Execute Dynamic Methods](https://docs.microsoft.com/en-us/dotnet/framework/reflection-and-codedom/how-to-define-and-execute-dynamic-methods) and [DynamicMethod](https://docs.microsoft.com/en-us/dotnet/api/system.reflection.emit.dynamicmethod)
 </details>
 
-- <details>
+<details>
     <summary><b>Disadvantages</b></summary>
 
+- _No support for context-bound generic types_ →  
+    .NET does not support context-bound generic types. A generic type can be derived from [`ContextBoundObject`](https://docs.microsoft.com/en-us/dotnet/api/system.contextboundobject), but trying to create an instance of that type causes a [`TypeLoadException`](https://docs.microsoft.com/en-us/dotnet/api/system.typeloadexception).
+
+- _Enumerations cannot have generic type parameters_ →  
+    An enumeration can be generic only incidentally for example, because it is nested in a generic type that is defined using C#. Browse [Enumerations](https://docs.microsoft.com/en-us/dotnet/standard/base-types/common-type-system#enumerations) for more details.
+
+- _Lightweight dynamic methods cannot be generic_.
+
+- A nested type that is enclosed in a generic type cannot be instantiated unless types have been assigned to the type parameters of all enclosing types. Another way of saying this is that in reflection, a nested type that is defined using these languages includes the type parameters of all its enclosing types. Browse [Nested Types](https://docs.microsoft.com/en-us/dotnet/api/system.type.makegenerictype?view=net-6.0#nested-types) for more details.
 </details>
