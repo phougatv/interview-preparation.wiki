@@ -1,4 +1,10 @@
 ## C#  
+- <details>
+    <summary>Programming Guide</summary>
+
+    - [Types](https://github.com/phougatv/interview-preparation/wiki/Types)
+    - [_References_]()
+  </details>
 
 ## .NET
 - <details>
