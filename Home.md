@@ -2,15 +2,6 @@
 
 ## .NET
 - <details>
-    <summary>Memory Management</summary>  
-
-    - [Managed, Unmanaged & IL code](https://github.com/phougatv/interview-preparation/wiki/Managed,-Unmanaged-&-IL-Code)
-    - [Garbage Collection](https://github.com/phougatv/interview-preparation/wiki/Garbage-Collection)
-    - [Cleanup Unmanaged Resources](https://github.com/phougatv/interview-preparation/wiki/Cleanup-Unmanaged-Resources)
-    - [_References_](https://github.com/phougatv/interview-preparation/wiki/Memory-Management-References)
-  </details>  
-
-- <details>
     <summary>Fundamental Coding Components</summary>  
 
     - [Base Types Overview]()
@@ -20,6 +11,28 @@
     - [Events]()
     - [Exceptions]()
     - [_References_](https://github.com/phougatv/interview-preparation/wiki/Fundamental-Coding-Components-References)
+  </details>  
+
+- <details>
+    <summary>Memory Management</summary>  
+
+    - [Managed, Unmanaged & IL code](https://github.com/phougatv/interview-preparation/wiki/Managed,-Unmanaged-&-IL-Code)
+    - [Garbage Collection](https://github.com/phougatv/interview-preparation/wiki/Garbage-Collection)
+    - [Cleanup Unmanaged Resources](https://github.com/phougatv/interview-preparation/wiki/Cleanup-Unmanaged-Resources)
+    - [_References_](https://github.com/phougatv/interview-preparation/wiki/Memory-Management-References)
+  </details>  
+
+- <details>
+    <summary>Parallel Processing, Concurrency, and Async</summary>  
+
+    - <details>
+        <summary>Asynchronous Programming Patterns</summary>  
+
+        - [Task-based Asynchronous Pattern (TAP)](https://github.com/phougatv/interview-preparation/wiki/Generic-Types)
+        - [Event-based Asynchronous Pattern (EAP)](https://github.com/phougatv/interview-preparation/wiki/Collections-and-Data-Structures)
+        - [Asynchronous Programming Model](https://github.com/phougatv/interview-preparation/wiki/Delegates-and-Lambdas)
+        - [_References_](https://github.com/phougatv/interview-preparation/wiki/Fundamental-Coding-Components-References)
+      </details>
   </details>  
 
 ## REST ([_ref_](https://github.com/phougatv/interview-preparation/wiki/References-REST))  
