@@ -1,18 +1,26 @@
-## Vocabulary
-- Live Objects → Reachable Objects
-- Dead Objects → Unreachable Objects  
-- Managed Heap → Virtual Address Space
+## Terminology
+<details>
+    <summary><b>Click to expand</b></summary>
+
+- Live Objects → Reachable Objects, objects that can be accessed by GC (via application roots).  
+- Dead Objects → Unreachable Objects, objects that cannot be accessed by GC (via application roots).  
+- Managed Heap → Virtual Address Space  
 - LOH → Large Object Heap  
 - SOH → Small Object Heap  
+</details>
 
 ## 1. What is automatic memory management (AMM)? Mention few of its advantages.
+<details>
+    <summary><b>Answer</b></summary>
+
 It is a service provided by CLR's GC during the [Managed Execution](https://docs.microsoft.com/en-us/dotnet/standard/managed-execution-process) where GC manages the allocation and release of memory for an application.  
 
-### Advantages →  
-- Frees developers from having to manually release memory.
-- Allocates objects on the managed heap efficiently.
-- Reclaims objects that are no longer being used, clears their memory, and keeps the memory available for future allocations. Managed objects automatically get clean content to start with, so their constructors don't have to initialize every data field.
-- Provides memory safety by making sure that an object cannot use for itself the memory allocated for another object.
+- Advantages →  
+    - Frees developers from having to manually release memory.
+    - Allocates objects on the managed heap efficiently.
+    - Reclaims objects that are no longer being used, clears their memory, and keeps the memory available for future allocations. Managed objects automatically get clean content to start with, so their constructors don't have to initialize every data field.
+    - Provides memory safety by making sure that an object cannot use for itself the memory allocated for another object.
+</details>
 
 ## 2. What is Managed Heap / Virtual Address Space?
 When a new process is initialized, the CLR reserves a contiguous region of address space for this process, this reserved address space is called the managed heap.  
@@ -27,7 +35,7 @@ When a new process is initialized, the CLR reserves a contiguous region of addre
     - **Committed →** _Block of memory is assigned to physical storage._
 
 ## 3. How memory allocation works?
-When a new process is initialized, the runtime creates a managed heap (defined in the previous question). This managed heap maintains a pointer to the address where the next object in the heap will be allocated. Initially, this pointer is set to the managed heap's base address. All reference types are allocated on the managed heap.  
+When a new process is initialized, the runtime creates a [managed heap](https://github.com/phougatv/interview-preparation/wiki/Garbage-Collection#2-what-is-managed-heap--virtual-address-space). This managed heap maintains a pointer to the address where the next object in the heap will be allocated. Initially, this pointer is set to the managed heap's base address. All reference types are allocated on the managed heap.  
 
 When an application creates the first reference type, memory is allocated for the type at the base address of the managed heap. When the application creates next object, the GC allocates memory for it in the address space immediately following the first object. As long as the space is available on the managed heap, the GC continues to allocate memory for new objects in this manner.  
 
