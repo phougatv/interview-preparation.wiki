@@ -62,3 +62,52 @@ Whereas in **code snippet B**, we are trying to make a conversion where risk of 
     ```  
 Without it the program will not compile and will give compile-time error.
 </details>
+
+## 5. What will be output of the following code snippets and why?
+<details>
+    <summary><b>Code snippet</b></summary>
+
+Consider the following 2 classes:  
+    
+    //class Animal
+    public class Animal
+    {
+        public virtual void Eats()
+        {
+            Console.WriteLine($"GetType().Name" eats);
+        }
+    }
+
+    //class Giraffe
+    public class Giraffe
+    {
+        public void Runs()
+        {
+            Console.WriteLine("Giraffe runs");
+        }
+    }
+
+- **A:**
+    ```
+    Animal animal = new Animal();
+    Giraffe giraffe = (Giraffe)animal;
+    giraffe.Runs();
+    ```
+- **B:**
+    ```
+    Giraffe giraffe_1 = new Giraffe();
+    Animal animal = giraffe();
+    Giraffe giraffe_2 = (Giraffe)animal;
+    giraffe_2.Runs();
+    ```
+- **C:**
+    ```
+    
+    ```
+</details>
+
+<details>
+    <summary><b>Answer</b></summary>
+
+A
+</details>
