@@ -27,8 +27,8 @@ These kind of operations are called _type conversions_.
 There are basically 4 types of conversions.  
 - Implicit Conversions →  
     No special syntax is required because the conversion always succeeds and no data will be lost. Examples includes conversions from smaller to larger integral types, and conversions from derived classes to base classes, [see detailed explanation](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/language-specification/conversions#102-implicit-conversions).
-- Explicit Conversions (Casting/Casts) →  
-    Explicit conversion require a [cast expression](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/operators/type-testing-and-cast#cast-expression). Casting is required when information might be lost in the conversion, or when the conversion might not succeed for other reasons. Typical examples include numeric conversion to a type that has less precision or a smaller range, and conversion of a base class instance to a derived class.
+- Explicit Conversions (Casting/Cast) →  
+    Explicit conversion require a [cast expression](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/operators/type-testing-and-cast#cast-expression). If a conversion cannot be made without a risk of losing information, the compiler requires that you perform an explicit conversion, which is called a cast. A cast is a way of explicitly informing the compiler that you intend to make the conversion and that you are aware that data loss might occur, or the cast may fail at run time.
 - User-defined Conversions →  
     User-defined conversions are performed by special methods that you can define to enable explicit and implicit conversions between custom types that do not have a base class–derived class relationship. For more information, see [User-defined conversion operators](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/operators/user-defined-conversion-operators).
 - Conversions with Helper classes →  
@@ -56,8 +56,9 @@ There are basically 4 types of conversions.
 
 In **code snippet A**, moving the value from current data-type to the data-type that is bigger in size will require no special syntax and no data will be lost, thus it is called implicit conversion.
 
-Whereas in **code snippet B**, we are trying to move a value of data-type that is smaller in size than the current data-type. The compiler can do this, and if this succeeds then the result might end in data loss or the conversion might not succeed at all for various other reasons. Now, the compiler wants to know if we understand the risks of this conversion. According to the **snippet B** the compiler knows that we don't understand the risks and thus gives a compile-time error. We then have to tell the compiler explicitly that we understand the risks and want to move ahead with the conversion then we have to explicitly inform the compiler as follows:  
+Whereas in **code snippet B**, we are trying to make a conversion where risk of data loss is involved, then the compiler requires that you perform an explicit conversion, also called _cast_. A _cast_ is a way of explicitly informing the compiler that you intend to make the conversion and that you are aware that a data loss might occur, or the cast may fail at run-time. This is how you perform a cast:  
     ```
     Int16 i16 = (Int16)i32; //explicit conversion or casting
-    ```
+    ```  
+Without it the program will not compile and will give compile-time error.
 </details>
