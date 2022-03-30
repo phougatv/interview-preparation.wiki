@@ -96,7 +96,7 @@ Consider the following 2 classes:
 - **B:**
     ```
     Giraffe giraffe_1 = new Giraffe();
-    Animal animal = giraffe();
+    Animal animal = giraffe_1;
     Giraffe giraffe_2 = (Giraffe)animal;
     giraffe_2.Runs();
     ```
@@ -109,5 +109,31 @@ Consider the following 2 classes:
 <details>
     <summary><b>Answer</b></summary>
 
-A
+- **A:**
+    ```
+    Animal animal = new Animal();
+    Giraffe giraffe = (Giraffe)animal;
+    giraffe.Runs();
+    ```
+    This will throw a `System.InvalidCastException` at line 2, because here a parent (general) type is tried to cast as a child (specific) type. To avoid this we must use `is` or `as` to check if a cast is valid and will be successful:
+    ```
+    public void DoSomethingIfAnimalIsGiraffe()
+    {
+        Animal animal = new Animal();
+        if (!(animal is Giraffe)) //checks if animal is not a Giraffe
+        {
+            return;
+        }
+
+        //do something if the animal is a giraffe.
+    }
+    ```
+- **B:**
+    ```
+    Giraffe giraffe_1 = new Giraffe();
+    Animal animal = giraffe;
+    Giraffe giraffe_2 = (Giraffe)animal;
+    giraffe_2.Runs();
+    ```
+    This will be executed successfully.
 </details>
