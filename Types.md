@@ -100,10 +100,6 @@ Consider the following 2 classes:
     Giraffe giraffe_2 = (Giraffe)animal;
     giraffe_2.Runs();
     ```
-- **C:**
-    ```
-    
-    ```
 </details>
 
 <details>
@@ -115,7 +111,7 @@ Consider the following 2 classes:
     Giraffe giraffe = (Giraffe)animal;
     giraffe.Runs();
     ```
-    This will throw a `System.InvalidCastException` at line 2, because here a parent (general) type is tried to cast as a child (specific) type. To avoid this we must use `is` or `as` to check if a cast is valid and will be successful:
+    In some reference type conversions, the compiler cannot determine whether a cast will be valid. It is possible for a cast operation that compiles correctly to fail at run time. This will throw a `System.InvalidCastException` at line 2, because here a parent (general) type is tried to cast as a child (specific) type. To avoid this we must use `is` or `as` to check if a cast is valid and will be successful:
     ```
     public void DoSomethingIfAnimalIsGiraffe()
     {
@@ -135,5 +131,5 @@ Consider the following 2 classes:
     Giraffe giraffe_2 = (Giraffe)animal;
     giraffe_2.Runs();
     ```
-    This will be executed successfully.
+    This will be executed successfully, because the internal object remains `Giraffe` even though it has been passed around first as `Animal` and then `Giraffe`.
 </details>
