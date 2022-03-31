@@ -133,3 +133,30 @@ Consider the following 2 classes:
     ```
     This will be executed successfully, because the internal object remains `Giraffe` even though it has been passed around first as `Animal` and then `Giraffe`.
 </details>
+
+## 6. What is boxing?
+<details>
+    <summary><b>Answer</b></summary>
+
+Boxing is when a value of _value-type_ is converted to a _reference-type_.
+
+![Boxing conversion](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/types/media/boxing-and-unboxing/boxing-operation-i-o-variables.gif)
+</details>
+
+## 7. What is un-boxing?
+
+## 8. Consider the following code snippet and explain if it is still called or not called boxing, and why?
+<details>
+    <summary><b>Code snippet</b></summary>
+
+    public class ExampleClass
+    {
+        public int IntProperty { get; set; }
+    }
+
+    public class Program
+    {
+        ExampleClass ec = new ExampleClass();
+        object obj = ec;                        //Is it boxing?
+    }
+</details>
