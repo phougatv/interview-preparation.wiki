@@ -1,4 +1,4 @@
-## Programming Guide
+## Types
 <details>
     <summary><i>References</i></summary>
 
