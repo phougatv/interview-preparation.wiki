@@ -63,4 +63,4 @@
 
 ## ⭕Entity Framework
 
-## ⭕MSSQL
+## ⭕MS SQL Server
