@@ -141,11 +141,12 @@ Consider the following 2 classes:
 Boxing is when a value of _value-type_ is converted to a _reference-type_.
 
 ![Boxing conversion](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/types/media/boxing-and-unboxing/boxing-operation-i-o-variables.gif)
+Image borrowed from MSDN!
 </details>
 
 ## 7. What is un-boxing?
 
-## 8. Consider the following code snippet and explain if it is still called or not called boxing, and why?
+## 8. Consider the following code snippet and tell if it is boxing or not, and why?
 <details>
     <summary><b>Code snippet</b></summary>
 
@@ -159,4 +160,12 @@ Boxing is when a value of _value-type_ is converted to a _reference-type_.
         ExampleClass ec = new ExampleClass();
         object obj = ec;                        //Is it boxing?
     }
+</details>
+
+<details>
+    <summary><b>Answer</b></summary>
+
+Line 2 in class `Program.cs` of the above-mentioned code snippet is **not a boxing**, it is performing a _reference conversion_.  
+
+A value of _reference-type_ is a _reference_. When a reference is assigned to a variable of type object, a copy of the reference is made in the storage location associated with the variable. This is a **reference conversion** and **not boxing**, because boxing happens when a _value_ of _value-type_ is converted to a _reference-type_.
 </details>
