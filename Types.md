@@ -141,10 +141,23 @@ Consider the following 2 classes:
 Boxing is when a value of _value-type_ is converted to a _reference-type_.
 
 ![Boxing conversion](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/types/media/boxing-and-unboxing/boxing-operation-i-o-variables.gif)
-Image borrowed from MSDN!
+borrowed from MSDN!
 </details>
 
 ## 7. What is un-boxing?
+<details>
+    <summary><b>Answer</b></summary>
+
+Unboxing is an explicit conversion from the type `Object` to a value-type or from an interface type to a value-type that implements the interface.
+
+Steps to keep in mind while unboxing →
+- Checking the object instance is `not null`, because attempting to unbox a `null` causes a [NullReferenceException](https://docs.microsoft.com/en-us/dotnet/api/system.nullreferenceexception).
+- Checking the object instance to make sure that it is a boxed value of the given value-type, because attempting to unbox a reference to an incompatible value-type causes an [InvalidCastException](https://docs.microsoft.com/en-us/dotnet/api/system.invalidcastexception).
+- Copying the value from the instance into the value-type variable.
+
+![Unboxing](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/types/media/boxing-and-unboxing/unboxing-conversion-operation.gif)
+borrowed from MSDN!
+</details>
 
 ## 8. Consider the following code snippet and tell if it is boxing or not, and why?
 <details>
