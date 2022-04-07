@@ -218,3 +218,14 @@ Line 2 in class `Program.cs` of the above-mentioned code snippet is **not a boxi
 
 A value of _reference-type_ is a _reference_. When a reference is assigned to a variable of type object, a copy of the reference is made in the storage location associated with the variable. This is a **reference conversion** and **not boxing**, because boxing happens when a _value_ of _value-type_ is converted to a _reference-type_.
 </details>
+
+## What is _pattern-matching_ technique?
+<details>
+    <summary><b>Answer</b></summary>
+
+Pattern matching is a technique where you test an expression to determine if it has certain characteristics. C# provides [`is`](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/operators/is) operator and [`switch`](https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/operators/switch-expression) expression just to name a few.
+
+For more details visit the following links:
+- [Pattern matching overview](https://docs.microsoft.com/en-us/dotnet/csharp/fundamentals/functional/pattern-matching)
+- [Tutorial: User pattern matching to build type-driven and data-driven algorithms](https://docs.microsoft.com/en-us/dotnet/csharp/fundamentals/tutorials/pattern-matching)
+</details>
