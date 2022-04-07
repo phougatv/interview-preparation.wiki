@@ -25,7 +25,7 @@
     - [Managed, Unmanaged & IL code](https://github.com/phougatv/interview-preparation/wiki/Managed,-Unmanaged-&-IL-Code)
     - [Garbage Collection](https://github.com/phougatv/interview-preparation/wiki/Garbage-Collection)
     - [Cleanup Unmanaged Resources](https://github.com/phougatv/interview-preparation/wiki/Cleanup-Unmanaged-Resources)
-    - [_References_](https://github.com/phougatv/interview-preparation/wiki/Memory-Management-References)
+    - [_References_](https://github.com/phougatv/interview-preparation/wiki/.NET-References#memory-management)
   </details>  
 
 - <details>
