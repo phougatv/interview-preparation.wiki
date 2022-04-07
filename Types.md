@@ -26,7 +26,7 @@ For example in C#:
     <summary><b>Definition</b></summary>
 
 A language is _dynamically-typed_ if the type is associated with run-time values, and not named variables/fields/etc. This means as a programmer one can write a little quicker because you do not have to specify types every time. Examples → JavaScript, Perl, Ruby, Python, PHP etc.  
-For example in JS this is a valid code and will run successfully:
+For example this is a valid JS code and will run successfully:
     
     //Example 1
     var str = "Hello World";    
