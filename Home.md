@@ -1,71 +1,72 @@
-## C#  
+## 🚧C#  
 - <details>
-    <summary>Programming Guide</summary>
+    <summary>🚧Programming Guide</summary>
 
-    - [Types](https://github.com/phougatv/interview-preparation/wiki/Types)
+    - 🚧[Types](https://github.com/phougatv/interview-preparation/wiki/Types)
     - [_References_]()
   </details>
 
-## .NET
+## 🚧.NET
 - <details>
-    <summary>Fundamental Coding Components</summary>  
+    <summary>⭕Fundamental Coding Components</summary>  
 
-    - [Base Types Overview]()
-    - [Generic Types](https://github.com/phougatv/interview-preparation/wiki/Generic-Types)
-    - [Collections and Data Structures](https://github.com/phougatv/interview-preparation/wiki/Collections-and-Data-Structures)
-    - [Delegates and Lambdas](https://github.com/phougatv/interview-preparation/wiki/Delegates-and-Lambdas)
-    - [Events]()
-    - [Exceptions]()
+    - ⭕[Base Types Overview]()
+    - ⭕[Generic Types](https://github.com/phougatv/interview-preparation/wiki/Generic-Types)
+    - ⭕[Collections and Data Structures](https://github.com/phougatv/interview-preparation/wiki/Collections-and-Data-Structures)
+    - ⭕[Delegates and Lambdas](https://github.com/phougatv/interview-preparation/wiki/Delegates-and-Lambdas)
+    - ⭕[Events]()
+    - ⭕[Exceptions]()
     - [_References_]()
   </details>  
 
 - <details>
-    <summary>Memory Management</summary>  
+    <summary>✔️Memory Management</summary>  
 
-    - [Managed, Unmanaged & IL code](https://github.com/phougatv/interview-preparation/wiki/Managed,-Unmanaged-&-IL-Code)
-    - [Garbage Collection](https://github.com/phougatv/interview-preparation/wiki/Garbage-Collection)
-    - [Cleanup Unmanaged Resources](https://github.com/phougatv/interview-preparation/wiki/Cleanup-Unmanaged-Resources)
+    - ✔️[Managed, Unmanaged & IL code](https://github.com/phougatv/interview-preparation/wiki/Managed,-Unmanaged-&-IL-Code)
+    - ✔️[Garbage Collection](https://github.com/phougatv/interview-preparation/wiki/Garbage-Collection)
+    - ✔️[Cleanup Unmanaged Resources](https://github.com/phougatv/interview-preparation/wiki/Cleanup-Unmanaged-Resources)
     - [_References_](https://github.com/phougatv/interview-preparation/wiki/.NET-References#memory-management)
   </details>  
 
 - <details>
-    <summary>Parallel Processing, Concurrency, and Async</summary>  
+    <summary>⭕Parallel Processing, Concurrency, and Async</summary>  
 
     - <details>
-        <summary>Asynchronous Programming Patterns</summary>  
+        <summary>⭕Asynchronous Programming Patterns</summary>  
 
-        - [Task-based Asynchronous Pattern (TAP)]()
-        - [Event-based Asynchronous Pattern (EAP)]()
-        - [Asynchronous Programming Model]()
+        - ⭕[Task-based Asynchronous Pattern (TAP)]()
+        - ⭕[Event-based Asynchronous Pattern (EAP)]()
+        - ⭕[Asynchronous Programming Model]()
         - [_References_]()
       </details>  
     - <details>
-        <summary>Threading</summary>  
+        <summary>⭕Threading</summary>  
 
-        - [Managed Threading Basics]()
-        - [Using Threads and Threading]()
-        - [Threading Objects and Features]()
+        - ⭕[Managed Threading Basics]()
+        - ⭕[Using Threads and Threading]()
+        - ⭕[Threading Objects and Features]()
         - [_References_]()
       </details>  
 
   </details>  
 
 - <details>
-    <summary>Testing</summary>  
+    <summary>⭕Testing</summary>  
 
-    - [Unit Testing]()
-    - [Functional Testing]()
+    - ⭕[Unit Testing]()
+    - ⭕[Functional Testing]()
+    - ⭕[Performance Testing]()
   </details>
 
-## REST ([_ref_](https://github.com/phougatv/interview-preparation/wiki/References-REST))  
+## ⭕REST ([_ref_](https://github.com/phougatv/interview-preparation/wiki/References-REST))  
 
-## ASP.NET
+## ⭕ASP.NET
 
 #### _References_
 1. The Little ASP.NET Core Book → [PDF](https://s3.amazonaws.com/recaffeinate-files/LittleAspNetCoreBook.pdf), [GitBook](https://nbarbettini.gitbooks.io/little-asp-net-core-book/content/)
 2. [Advanced techniques around ASP.NET Core Users and their claims](https://www.thereformedprogrammer.net/advanced-techniques-around-asp-net-core-users-and-their-claims/)
 
 
-## Entity Framework
+## ⭕Entity Framework
 
-## MS SQL
+## ⭕MSSQL
