@@ -1,13 +1,19 @@
 ## 1. What are statically-typed languages?
-<details>
-    <summary><b>Answer</b></summary>
+- <details>
+    <summary><b>Definition</b></summary>
 
-Statically-typed languages have a [type system](https://en.wikipedia.org/wiki/Type_system). Simply put, variable types are _static_, meaning once you set a variable to a type, you cannot change it later during the execution. That is because _typing is associated with the variable rather than the value it refers to_.  
-For example in C#:  
+    Languages that have a [type system](https://en.wikipedia.org/wiki/Type_system). Simply put, variable types are _static_, meaning once you set a variable to a type, you cannot change it later during the execution. That is because _typing is associated with the variable rather than the value it refers to_.  
+    For example in C#:  
     
-    System.String str = "Hello World";    //variable str statically-typed as System.String would throw an error
-    str = 5;                              //since str is supposed to be a string only
+        System.String str = "Hello World";    //variable str statically-typed as System.String would throw an error
+        str = 5;                              //since str is supposed to be a string only
     
+</details>
+
+- <details>
+    <summary><b>Advantages</b></summary>
+
+
 </details>
 
 ## 2. What are type conversions in C#?
