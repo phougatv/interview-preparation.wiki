@@ -14,13 +14,13 @@ For example in C#:
 <details>
     <summary><b>Answer</b></summary>
 
-Because C# is a statically-type at compile-time, after a variable is declared, it cannot be declared again or assigned a value of another type unless that type is implicitly convertible to the variable's type.
+Because C# is a statically-type at compile-time, so after a variable is declared, it cannot be declared again or assigned a value of another type unless that type is implicitly convertible to the variable's type.
 
 When one needs to copy a value into a variable or method parameter of another type. For example, when one have an `int` variable that you need to pass to a method whose parameter is typed as `double`. Or one might need to assign a class variable to a variable of an interface type (implemented by the said class).  
 These kind of operations are called _type conversions_.
 </details>
 
-## 3. What are the different types of conversion in C#?
+## 3. What are the different types of _type-conversions_ in C#?
 <details>
     <summary><b>Answer</b></summary>
 
@@ -54,9 +54,9 @@ There are basically 4 types of conversions.
 <details>
     <summary><b>Answer</b></summary>
 
-In **code snippet A**, moving the value from current data-type to the data-type that is bigger in size will require no special syntax and no data will be lost, thus it is called implicit conversion.
+**Code snippet A** tries to convert the value from current data-type (which is `Int16`) to the data-type (`Int32`) that is bigger in size, so no data will be lost and no special syntax is need to perform it, thus it is called implicit conversion.
 
-Whereas in **code snippet B**, we are trying to make a conversion where risk of data loss is involved, then the compiler requires that you perform an explicit conversion, also called _cast_. A _cast_ is a way of explicitly informing the compiler that you intend to make the conversion and that you are aware that a data loss might occur, or the cast may fail at run-time. This is how you perform a cast:  
+Whereas in **code snippet B**, we are trying to perform a conversion where risk of data loss is involved, compiler knows this and thus requires you to perform an explicit conversion, also called _cast_. A _cast_ is a way of explicitly informing the compiler that you intend to make the conversion even though data loss might occur during it, or the cast may fail at run-time. This is how you perform a cast:  
     ```
     Int16 i16 = (Int16)i32; //explicit conversion or casting
     ```  
