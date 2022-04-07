@@ -1,22 +1,52 @@
-## 1. What are statically-typed languages?
-- <details>
+## What are statically-typed languages?
+<details>
     <summary><b>Definition</b></summary>
 
-    Languages that have a [type system](https://en.wikipedia.org/wiki/Type_system). Simply put, variable types are _static_, meaning once you set a variable to a type, you cannot change it later during the execution. That is because _typing is associated with the variable rather than the value it refers to_.  
-    For example in C#:  
+A language is _statically-typed_ if the type of a variable is known at compile time. In other words, languages that have a [type system](https://en.wikipedia.org/wiki/Type_system) are called _statically-typed_ languages.
+
+Simply put, variable types are _static_, meaning once you set a variable to a type, you cannot change it later during the execution. That is because _typing is associated with the variable rather than the value it refers to_.  
+For example in C#:  
     
-        System.String str = "Hello World";    //variable str statically-typed as System.String would throw an error
-        str = 5;                              //since str is supposed to be a string only
+    System.String str = "Hello World";    //variable str statically-typed as System.String would throw an error
+    str = 5;                              //since str is supposed to be a string only
     
 </details>
 
-- <details>
-    <summary><b>Advantages</b></summary>
+<details>
+    <summary><b>Pros</b></summary>
 
-
+- Compile-time error checking
+- Better performance
+- One can get hints and documentation inside your IDE while one codes.
+- Easier to find things (class/variable/interface etc.). Once can easily jump to the class or variable definition as well as to the implementation of an interface
 </details>
 
-## 2. What are type conversions in C#?
+## What are dynamically-typed languages?
+<details>
+    <summary><b>Definition</b></summary>
+
+A language is _dynamically-typed_ if the type is associated with run-time values, and not named variables/fields/etc. This means as a programmer one can write a little quicker because you do not have to specify types every time. Examples → JavaScript, Perl, Ruby, Python, PHP etc.  
+For example in JS this is a valid code and will run successfully:
+    
+    //Example 1
+    var str = "Hello World";    
+    str = 5;   
+        
+    //Example 2         
+    var str = 4;
+    str + "1";        //Output: 41
+    str + 1;          //Output: 5
+</details>
+
+<details>
+    <summary><b>Pros</b></summary>
+
+- Less boilerplate code; more succinct/less verbose.
+- Fast development cycles; Make changes and test it immediately (no compilation step)
+- Less time debugging syntax and semantic errors.
+</details>
+
+## What are type conversions in C#?
 <details>
     <summary><b>Answer</b></summary>
 
@@ -26,7 +56,7 @@ When one needs to copy a value into a variable or method parameter of another ty
 These kind of operations are called _type conversions_.
 </details>
 
-## 3. What are the different types of _type-conversions_ in C#?
+## What are the different types of _type-conversions_ in C#?
 <details>
     <summary><b>Answer</b></summary>
 
@@ -41,7 +71,7 @@ There are basically 4 types of conversions.
     To convert between non-compatible types, such as integers and `System.DateTime` objects, or hexadecimal strings and byte arrays, you can use the `System.BitConverter` class, the `System.Convert` class, and the `Parse` methods of the built-in numeric types, such as `Int32.Parse`.
 </details>
 
-## 4. Why dev needs to specify explicit conversion and not implicit conversion OR Why snippet B gives compiler error and snippet A does not?
+## Why dev needs to specify explicit conversion and not implicit conversion OR Why snippet B gives compiler error and snippet A does not?
 <details>
     <summary><b>Code snippet</b></summary>
 
@@ -69,7 +99,7 @@ Whereas in **code snippet B**, we are trying to perform a conversion where risk 
 Without it the program will not compile and will give compile-time error.
 </details>
 
-## 5. What will be output of the following code snippets and why?
+## What will be output of the following code snippets and why?
 <details>
     <summary><b>Code snippet</b></summary>
 
@@ -140,7 +170,7 @@ Consider the following 2 classes:
     This will be executed successfully, because the internal object remains `Giraffe` even though it has been passed around first as `Animal` and then `Giraffe`.
 </details>
 
-## 6. What is boxing?
+## What is boxing?
 <details>
     <summary><b>Answer</b></summary>
 
@@ -150,7 +180,7 @@ Boxing is when a value of _value-type_ is converted to a _reference-type_.
 borrowed from MSDN!
 </details>
 
-## 7. What is un-boxing?
+## What is un-boxing?
 <details>
     <summary><b>Answer</b></summary>
 
@@ -165,7 +195,7 @@ Steps to keep in mind while unboxing →
 borrowed from MSDN!
 </details>
 
-## 8. Consider the following code snippet and tell if it is boxing or not, and why?
+## Consider the following code snippet and tell if it is boxing or not, and why?
 <details>
     <summary><b>Code snippet</b></summary>
 
