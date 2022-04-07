@@ -1,10 +1,6 @@
-## 🚧C#  
-- <details>
-    <summary>🚧Programming Guide</summary>
-
-    - 🚧[Types](https://github.com/phougatv/interview-preparation/wiki/Types)
-    - [_References_]()
-  </details>
+## 🚧C#
+- 🚧[Types](https://github.com/phougatv/interview-preparation/wiki/Types)
+- [_References_](https://github.com/phougatv/interview-preparation/wiki/C%23-References#programming-guide)
 
 ## 🚧.NET
 - <details>
@@ -16,7 +12,6 @@
     - ⭕[Delegates and Lambdas](https://github.com/phougatv/interview-preparation/wiki/Delegates-and-Lambdas)
     - ⭕[Events]()
     - ⭕[Exceptions]()
-    - [_References_]()
   </details>  
 
 - <details>
@@ -25,7 +20,6 @@
     - ✔️[Managed, Unmanaged & IL code](https://github.com/phougatv/interview-preparation/wiki/Managed,-Unmanaged-&-IL-Code)
     - ✔️[Garbage Collection](https://github.com/phougatv/interview-preparation/wiki/Garbage-Collection)
     - ✔️[Cleanup Unmanaged Resources](https://github.com/phougatv/interview-preparation/wiki/Cleanup-Unmanaged-Resources)
-    - [_References_](https://github.com/phougatv/interview-preparation/wiki/.NET-References#memory-management)
   </details>  
 
 - <details>
@@ -37,7 +31,6 @@
         - ⭕[Task-based Asynchronous Pattern (TAP)]()
         - ⭕[Event-based Asynchronous Pattern (EAP)]()
         - ⭕[Asynchronous Programming Model]()
-        - [_References_]()
       </details>  
     - <details>
         <summary>⭕Threading</summary>  
@@ -45,7 +38,6 @@
         - ⭕[Managed Threading Basics]()
         - ⭕[Using Threads and Threading]()
         - ⭕[Threading Objects and Features]()
-        - [_References_]()
       </details>  
 
   </details>  
@@ -58,7 +50,9 @@
     - ⭕[Performance Testing]()
   </details>
 
-## ⭕REST ([_ref_](https://github.com/phougatv/interview-preparation/wiki/References-REST))  
+- [_References_](https://github.com/phougatv/interview-preparation/wiki/.NET-References)
+
+## ⭕REST ([_ref_](https://github.com/phougatv/interview-preparation/wiki/References-REST))
 
 ## ⭕ASP.NET
 
