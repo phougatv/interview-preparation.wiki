@@ -18,5 +18,5 @@ There are two types of temp tables → Local temp table (LTT) and Global temp ta
 <details>
     <summary><b>Pros</b></summary>
 
-
+- 
 </details>
