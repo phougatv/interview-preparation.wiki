@@ -1,6 +1,6 @@
 ## 🚧C#
 - 🚧[Types](https://github.com/phougatv/interview-preparation/wiki/Types)
-- [_References_](https://github.com/phougatv/interview-preparation/wiki/C%23-References#programming-guide)
+- [_References_](https://github.com/phougatv/interview-preparation/wiki/References-C%23)
 
 ## 🚧.NET
 - <details>
