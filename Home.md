@@ -64,4 +64,4 @@
 ## ⭕Entity Framework
 
 ## 🚧SQL Server
-- [_References_](https://github.com/phougatv/interview-preparation/wiki/SQL-Server-References)
+- [_References_](https://github.com/phougatv/interview-preparation/wiki/References-SQL-Server)
