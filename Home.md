@@ -50,7 +50,7 @@
     - ⭕[Performance Testing]()
   </details>
 
-- [_References_](https://github.com/phougatv/interview-preparation/wiki/.NET-References)
+- [_References_](https://github.com/phougatv/interview-preparation/wiki/References-.NET)
 
 ## ⭕REST ([_ref_](https://github.com/phougatv/interview-preparation/wiki/References-REST))
 
