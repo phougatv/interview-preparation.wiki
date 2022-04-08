@@ -64,4 +64,5 @@
 ## ⭕Entity Framework
 
 ## 🚧SQL Server
+- [Temp Tables, Table Variables, Table-Valued Parameters and TempDB](https://github.com/phougatv/interview-preparation/wiki/Table-Variables,-Table-Valued-Parameters,-TempDB,-and-Temp-Tables)
 - [_References_](https://github.com/phougatv/interview-preparation/wiki/References-SQL-Server)
