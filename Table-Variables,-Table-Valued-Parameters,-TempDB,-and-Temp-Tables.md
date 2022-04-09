@@ -40,8 +40,9 @@
 - <details>
     <summary><u><b>Usage</b></u></summary>
     
-    - Return a table from a function
-    - To store a small amount of data in table format and not perform any complex queries on it including joins.
+    - Return a table from a function.
+    - Pass a table to a stored procedure.
+    - To store a small amount of data in table format and not perform any complex queries on it, including joins.
     </details>
 </details>
 
