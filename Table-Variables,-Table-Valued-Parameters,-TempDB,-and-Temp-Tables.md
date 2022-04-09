@@ -20,14 +20,14 @@ Without the proper cardinality estimates, queries with large _table variables_ a
 
 - One cannot change the table definition after the initial `DECLARE` statement.
 - One can use the allowed constraints (`CHECK`, `PRIMARY KEY`, `UNIQUE KEY`, and  `NULL/NOT NULL`) on _table variables_.
-- Distribution Statistics aren't maintained on its columns →  
+- Distribution Statistics aren't maintained on its columns:  
     Which lead query optimizer to assume that _table variable_ is empty (or contains a single row), so it picks operators for the execution plan that work best with a small set of records, like `NESTED LOOPS` operator for a `JOIN` operation, which result in poor performance on `JOINS`.
-- Private →  
+- Private:  
     Not accessible outside the routine or batch they were created, and are disposed of once the routine or batch ends.
-- Triggers fewer recompiles →
+- Triggers fewer recompiles:
     - ✔️ Advantageous if you're expecting rows <= 100 in your _table variable_ and the query in which the _table variable_ is created, is not performing any complex operations using it.
     - ❌ Disadvantageous when vice-versa of the previous statement.
-    - Go through the following reference →
+    - Go through the following reference:
         - [Table variable deferred compilation MSDN](https://docs.microsoft.com/en-us/sql/relational-databases/performance/intelligent-query-processing?view=sql-server-ver15#table-variable-deferred-compilation)
         - [Temp Table Recompiles](https://sqlserverplanet.com/optimization/temp-table-recompiles)
 - Requires less locking resources as they are _private_ to the process that created them.
