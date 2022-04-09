@@ -19,7 +19,7 @@ Without the proper cardinality estimates, queries with large _table variables_ a
     <summary><b>Few important points to remember</b></summary>
 
 - One cannot change the table definition after the initial `DECLARE` statement.
-- One can the allowed constraints (`CHECK`, `PRIMARY KEY`, `UNIQUE KEY`, and  `NULL/NOT NULL`) on _table variables_.
+- One can use the allowed constraints (`CHECK`, `PRIMARY KEY`, `UNIQUE KEY`, and  `NULL/NOT NULL`) on _table variables_.
 - Distribution Statistics aren't maintained on its columns →  
     Which lead query optimizer to assume that _table variable_ is empty (or contains a single row), so it picks operators for the execution plan that work best with a small set of records, like `NESTED LOOPS` operator for a `JOIN` operation, which result in poor performance on `JOINS`.
 - Private →  
