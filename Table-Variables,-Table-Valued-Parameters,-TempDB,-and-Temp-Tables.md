@@ -47,7 +47,7 @@
 
 ## Table-Valued Parameters
 <details>
-    <summary><u><b>Explanation</b></u></summary>
+    <summary><b>Explanation</b></summary>
 
 The Table-Valued Parameter (TVP) is a special type of table variable that extends its use. When table variables are passed as parameters, the table is materialized in the TempDB system database as a table variable and passed by reference, a pointer to the table in the TempDB.
 
