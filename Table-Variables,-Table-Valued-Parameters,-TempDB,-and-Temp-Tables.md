@@ -107,6 +107,11 @@ The TVP solves the common problem of wanting to pass a local variable to dynamic
 </details>
 
 ## TempDB
+<details>
+    <summary><b>Explanation</b></summary>
+
+
+</details>
 
 ## Use Tables in TempDB
 
