@@ -1,3 +1,14 @@
+## Data Structures
+- <details>
+    <summary>⭕Self-Balancing Binary Search Trees</summary>  
+
+    - ⭕[Red Black Tree]()
+    - ⭕[AVL Tree]()
+    - ⭕[B Tree]()
+  </details>
+
+## Algorithms
+
 ## 🚧C#
 - 🚧[Types](https://github.com/phougatv/interview-preparation/wiki/Types)
 - [_References_](https://github.com/phougatv/interview-preparation/wiki/References-C%23)
