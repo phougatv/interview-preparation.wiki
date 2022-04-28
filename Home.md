@@ -1,4 +1,19 @@
 ## Data Structures
+- Arrays
+- <details>
+    <summary>⭕Linked List</summary>  
+
+    - ⭕[Singly Linked List]()
+    - ⭕[Doubly Linked List]()
+    - ⭕[Doubly Circular Linked List]()
+  </details>
+- <details>
+    <summary>⭕Self-Balancing Binary Search Trees</summary>  
+
+    - ⭕[Red Black Tree]()
+    - ⭕[AVL Tree]()
+    - ⭕[B Tree]()
+  </details>
 - <details>
     <summary>⭕Self-Balancing Binary Search Trees</summary>  
 
