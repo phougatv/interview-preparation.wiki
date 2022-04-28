@@ -1,5 +1,10 @@
 ## Data Structures
-- Arrays
+- <details>
+    <summary>⭕Array</summary>  
+
+    - ⭕[Array]()
+    - ⭕[Dynamic Array (also known as List<T> in .NET)]()
+  </details>
 - <details>
     <summary>⭕Linked List</summary>  
 
@@ -7,13 +12,8 @@
     - ⭕[Doubly Linked List]()
     - ⭕[Doubly Circular Linked List]()
   </details>
-- <details>
-    <summary>⭕Self-Balancing Binary Search Trees</summary>  
-
-    - ⭕[Red Black Tree]()
-    - ⭕[AVL Tree]()
-    - ⭕[B Tree]()
-  </details>
+- ⭕Stack
+- ⭕Queue
 - <details>
     <summary>⭕Self-Balancing Binary Search Trees</summary>  
 
