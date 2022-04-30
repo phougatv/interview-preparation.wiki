@@ -7,3 +7,12 @@
     - [Programiz](https://www.programiz.com/dsa/red-black-tree)
     - [Red-Black Tree | Set 1 (Introduction)](https://www.geeksforgeeks.org/red-black-tree-set-1-introduction-2/)
   </details>
+
+- <details>
+    <summary>Red-Black Tree VS AVL Tree</summary>
+
+    - [Performance Analysis of BSTs in System Software](https://benpfaff.org/papers/libavl.pdf)
+    - [Performance of AVL & Red-Black Trees in Java](https://refactoringlightly.wordpress.com/2017/10/29/performance-of-avl-red-black-trees-in-java/)
+    - [Red-Black tree over AVL tree-1](https://stackoverflow.com/questions/13852870/red-black-tree-over-avl-tree#answer-23277366)
+    - [Red-Black tree over AVL tree-2](https://stackoverflow.com/questions/13852870/red-black-tree-over-avl-tree#answer-46696322)
+</details>
