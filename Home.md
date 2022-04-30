@@ -18,7 +18,7 @@
 
     - ⭕Tree
         - ⭕Self-Balancing BST
-            - ⭕[Red Black Tree]()
+            - ⭕[Red-Black Tree](https://github.com/phougatv/interview-preparation/wiki/Red-Black-Tree)
             - ⭕AVL Tree
             - ⭕B Tree
 </details>
