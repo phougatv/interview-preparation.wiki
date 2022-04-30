@@ -11,6 +11,7 @@
 - <details>
     <summary>Red-Black Tree VS AVL Tree</summary>
 
+    - [AVL Tree vs RB Tree](https://discuss.fogcreek.com/joelonsoftware/default.asp?cmd=show&ixPost=22948)
     - [Performance Analysis of BSTs in System Software](https://benpfaff.org/papers/libavl.pdf)
     - [Performance of AVL & Red-Black Trees in Java](https://refactoringlightly.wordpress.com/2017/10/29/performance-of-avl-red-black-trees-in-java/)
     - [Red-Black tree over AVL tree-1](https://stackoverflow.com/questions/13852870/red-black-tree-over-avl-tree#answer-23277366)
