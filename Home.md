@@ -1,26 +1,29 @@
 ## Data Structures
 - <details>
-    <summary>⭕Array</summary>  
+    <summary><b>⭕Linear</b></summary>
 
-    - ⭕[Array]()
-    - ⭕[Dynamic Array (also known as List<T> in .NET)]()
-  </details>
+    - ⭕Array
+    - ⭕List (Dynamic Array)
+    - ⭕Linked List
+        - ⭕Singly
+        - ⭕Doubly
+        - ⭕Circular
+        - ⭕Doubly Circular
+    - ⭕Stack
+    - ⭕Queue
+</details>
+
 - <details>
-    <summary>⭕Linked List</summary>  
+    <summary><b>⭕Non-Linear</b></summary>
 
-    - ⭕[Singly Linked List]()
-    - ⭕[Doubly Linked List]()
-    - ⭕[Doubly Circular Linked List]()
-  </details>
-- ⭕Stack
-- ⭕Queue
-- <details>
-    <summary>⭕Self-Balancing Binary Search Trees</summary>  
+    - ⭕Tree
+        - ⭕Self-Balancing BST
+            - ⭕[Red Black Tree]()
+            - ⭕AVL Tree
+            - ⭕B Tree
+</details>
 
-    - ⭕[Red Black Tree]()
-    - ⭕[AVL Tree]()
-    - ⭕[B Tree]()
-  </details>
+- [_References_](https://github.com/phougatv/interview-preparation/wiki/References-Data-Structures)
 
 ## Algorithms
 
