@@ -3,7 +3,7 @@ A Red-Black tree is a self-balancing binary search tree. Each node stores an ext
 
 ## Properties of RB-tree to balance its height:
 ✔️ Every node is either 🔴 or ⚫  
-✔️ Root is ⚫ and leaves (NIL's) is ⚫  
+✔️ Root is ⚫ and leaves (NIL's) are ⚫  
 ✔️ If a node is 🔴, then its parent and both its children are ⚫  
 ✔️ All simple paths from any node _x_ to a descendant leaf have the same number of ⚫ nodes = black-height(x);
 
