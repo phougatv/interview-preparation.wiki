@@ -1,5 +1,5 @@
 ## What is RB-Tree?
-A Red-Black tree is a self-balancing binary search tree. Each node stores an extra bit representing **_color_** (🔴 or ⚫), used to ensure that the tree remains balanced during insertions and deletions. In .NET [SortedSet](https://github.com/microsoft/referencesource/blob/master/System/compmod/system/collections/generic/sortedset.cs) used RB-tree implementation.
+A Red-Black tree is a self-balancing binary search tree. Each node stores an extra bit representing **_color_** (🔴 or ⚫), used to ensure that the tree remains balanced during insertions and deletions. In .NET [SortedSet](https://github.com/microsoft/referencesource/blob/master/System/compmod/system/collections/generic/sortedset.cs) uses RB-tree implementation.
 
 ## Properties of RB-tree to balance its height:
 ✔️ Every node is either 🔴 or ⚫  
