@@ -116,6 +116,142 @@ The **Endpoint** middleware in the preceding diagram executes the filter pipelin
 </details>
 
 <details>
+    <summary><h2>Convention-based middleware activation</h2></summary>
+
+Middleware is generally encapsulated in a class and exposed with an extension method. Consider the following middleware, which sets the culture for the current request from a query string:
+```
+public class Startup
+{
+    public void Configure(IApplicationBuilder app)
+    {
+        app.Use(async (context, next) =>
+        {
+            var cultureQuery = context.Request.Query["culture"];
+            if (!string.IsNullOrWhiteSpace(cultureQuery))
+            {
+                var culture = new CultureInfo(cultureQuery);
+
+                CultureInfo.CurrentCulture = culture;
+                CultureInfo.CurrentUICulture = culture;
+            }
+
+            // Call the next delegate/middleware in the pipeline
+            await next();
+        });
+
+        app.Run(async (context) =>
+        {
+            await context.Response.WriteAsync(
+                $"Hello {CultureInfo.CurrentCulture.DisplayName}");
+        });
+
+    }
+}
+```
+The following code moves the middleware delegate to a class:
+```
+using Microsoft.AspNetCore.Http;
+using System.Globalization;
+using System.Threading.Tasks;
+
+namespace Culture
+{
+    public class RequestCultureMiddleware
+    {
+        private readonly RequestDelegate _next;
+
+        public RequestCultureMiddleware(RequestDelegate next)
+        {
+            _next = next;
+        }
+
+        public async Task InvokeAsync(HttpContext context)
+        {
+            var cultureQuery = context.Request.Query["culture"];
+            if (!string.IsNullOrWhiteSpace(cultureQuery))
+            {
+                var culture = new CultureInfo(cultureQuery);
+
+                CultureInfo.CurrentCulture = culture;
+                CultureInfo.CurrentUICulture = culture;
+
+            }
+
+            // Call the next delegate/middleware in the pipeline
+            await _next(context);
+        }
+    }
+}
+```
+The middleware class must include:
+
+- A public constructor with a parameter of type `RequestDelegate`.
+- A public method named `Invoke` or `InvokeAsync`. This method must:
+    - Return a `Task`.
+    - Accept a first parameter of type `HttpContext`.  
+Additional parameters for the constructor and `Invoke`/`InvokeAsync` are populated by dependency injection (DI).
+
+We can now use `app.UseMiddleware<RequestCultureMiddleware>();` to provide a proper name (as per Microsoft standards) for our custom middleware.
+```
+using Microsoft.AspNetCore.Builder;
+
+namespace Culture
+{
+    public static class RequestCultureMiddlewareExtensions
+    {
+        public static IApplicationBuilder UseRequestCulture(
+            this IApplicationBuilder builder)
+        {
+            return builder.UseMiddleware<RequestCultureMiddleware>();
+        }
+    }
+}
+```
+The following code calls the middleware from Startup.Configure:
+```
+public class Startup
+{
+    public void Configure(IApplicationBuilder app)
+    {
+        app.UseRequestCulture();
+
+        app.Run(async (context) =>
+        {
+            await context.Response.WriteAsync(
+                $"Hello {CultureInfo.CurrentCulture.DisplayName}");
+        });
+    }
+}
+```
+
+Middleware is constructed once per application lifetime. Because middleware is constructed at app startup, not per-request, _scoped_ lifetime services used by middleware constructors aren't shared with other dependency-injected types during each request. If you must share a _scoped_ service between your middleware and other types, add these services to the `InvokeAsync` method's signature. The `InvokeAsync` method can accept additional parameters that are populated by DI:
+```
+public class CustomMiddleware
+{
+    private readonly RequestDelegate _next;
+
+    public CustomMiddleware(RequestDelegate next)
+    {
+        _next = next;
+    }
+
+    // IMyScopedService is injected into InvokeAsync
+    public async Task InvokeAsync(HttpContext httpContext, IMyScopedService svc)
+    {
+        svc.MyProperty = 1000;
+        await _next(httpContext);
+    }
+}
+```
+</details>
+
+<details>
+    <summary><h2>Factory-based middleware activation</h2></summary>
+
+
+</details>
+
+<details>
     <summary><h2>References</h2></summary>
 
 In case you need a detailed version, go through the first 3 references thoroughly, I doubt you will need anything else.
