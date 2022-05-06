@@ -1,5 +1,5 @@
 <details>
-    <summary>🔹<b>HTTP Request Pipeline</b></summary>
+    <summary><b><u>HTTP Request Pipeline</u></b></summary>
 
 The _Request Pipeline_ is a mechanism used by ASP.NET Core applications to process the HTTP requests and responses. The individual component that builds the request pipeline are called [_Request Delegates_](https://github.com/dotnet/aspnetcore/blob/main/src/Http/Http.Abstractions/src/RequestDelegate.cs).
 
@@ -21,9 +21,46 @@ The RequestDelegate type represents any Task returning method, which has a singl
 </details>
 
 <details>
-    <summary>🔹<b>Middleware</b></summary>
-ASP.NET Core request handling is achieved by chaining one or more `RequestDelegate` instances together. At a higher level, we often see this as a sequence of middleware components. When defining a middleware class, one of the main requirements is that it include a method named either `Invoke` or `InvokeAsync`.
-Middleware is a software component that's assembled into the app's HTTP Request Pipeline to handle requests and responses. Each component →  
+    <summary><b><u>Middleware</u></b></summary>
+
+ASP.NET Core request handling is achieved by chaining one or more `RequestDelegate` instances together. At a higher level, we often see this as a sequence of middleware components.  
+Each middleware component →  
 - Chooses whether to pass the request to the next component in the pipeline.
-- Can perform action
+- Can perform action work before and after the next component in the pipeline.
+
+When defining a middleware class, one of the main requirements is that it include a method named either `Invoke` or `InvokeAsync`, the later is more commonly used.
+```
+using Microsoft.AspNetCore.Http;
+using System.Globalization;
+using System.Threading.Tasks;
+
+namespace Culture
+{
+    public class RequestCultureMiddleware
+    {
+        private readonly RequestDelegate _next;
+
+        public RequestCultureMiddleware(RequestDelegate next)
+        {
+            _next = next;
+        }
+
+        public async Task InvokeAsync(HttpContext context)
+        {
+            var cultureQuery = context.Request.Query["culture"];
+            if (!string.IsNullOrWhiteSpace(cultureQuery))
+            {
+                var culture = new CultureInfo(cultureQuery);
+
+                CultureInfo.CurrentCulture = culture;
+                CultureInfo.CurrentUICulture = culture;
+
+            }
+
+            // Call the next request-delegate/middleware-component in the pipeline
+            await _next(context);
+        }
+    }
+}
+```
 </details>
