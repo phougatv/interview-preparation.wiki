@@ -248,7 +248,13 @@ public class CustomMiddleware
 <details>
     <summary><h2>Factory-based middleware activation</h2></summary>
 
+`IMiddlewareFactory`/`IMiddleware` is an extensibility point for middleware activation.
 
+`UseMiddleware` extension methods check if a middleware's registered type implements `IMiddleware`. If it does, the `IMiddlewareFactory` instance registered in the container is used to resolve the `IMiddleware` implementation instead of using the convention-based middleware activation logic. The middleware is registered as a _scoped_ or _transient_ service in the app's service container.
+
+Benefits:
+- Activation per client request (injection of scoped services)
+- Strong typing of middleware
 </details>
 
 <details>
