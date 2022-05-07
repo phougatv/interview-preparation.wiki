@@ -62,6 +62,21 @@
 
 ***
 <details>
+  <summary><h3>⭕ Design Principles</h3></summary>
+
+  - <details>
+    <summary>⭕ <b>S.O.L.I.D.</b></summary>
+
+    - [Single Responsibility]()
+    - [Open Closed]()
+    - [Liskov's Substitution]()
+    - [Interface Segregation]()
+    - [Dependency Inversion]()
+    </details>
+</details>
+
+***
+<details>
   <summary><h3>🚧 C#</h3></summary>
 
 - 🚧[Constant vs Readonly vs Static]()
