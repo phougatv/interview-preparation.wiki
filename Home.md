@@ -2,7 +2,7 @@
   <summary><h3>⭕ Data Structures</h3></summary>
 
   - <details>
-    <summary>⭕ <b><u>Linear</b></u></summary>
+    <summary>⭕ <b>Linear</b></summary>
 
       - ⭕Array
       - ⭕List (Dynamic Array)
@@ -15,7 +15,7 @@
       - ⭕Queue
     </details>
   - <details>
-    <summary>⭕ <b><u>Non-Linear</b></u></summary>
+    <summary>⭕ <b>Non-Linear</b></summary>
 
       - ⭕Tree
       - ⭕Self-Balancing BST
@@ -32,14 +32,31 @@
   <summary><h3>⭕ Algorithms</h3></summary>
 
   - <details>
-    <summary>⭕ <b><u>Sorting</b></u></summary>
+    <summary>⭕ <b>Sorting</b></summary>
 
-      
+    - Selection sort
+    - Insertion sort
+    - Bubble sort
+    - Quick sort
+    - Merge sort
+    - Intro sort
+    - Heap sort
+    - Block sort
+    - Cube sort
     </details>
   - <details>
-    <summary>⭕ <b><u>Searching</b></u></summary>
+    <summary>⭕ <b>Searching</b></summary>
 
-      
+      - <details>
+        <summary>⭕ String-searching Algorithms</summary>
+
+        - Knuth-Morris-Pratt
+        - Boyer-Moore
+        </details>
+      - <details>
+        <summary>⭕ String-searching Algorithms</summary>
+
+        </details>
     </details>
 </details>
 
@@ -86,7 +103,7 @@
           - ⭕[Asynchronous Programming Model]()
         </details>  
       - <details>
-          <summary>⭕Threading</summary>  
+          <summary>⭕ <b>Threading</b></summary>  
 
           - ⭕[Managed Threading Basics]()
           - ⭕[Using Threads and Threading]()
@@ -122,52 +139,43 @@
     - ⭕[Routing]()
     </details>
   - <details>
-    <summary><h3>⭕Advanced</h3></summary>
+    <summary><b>⭕Advanced</b></summary>
 
     - ⭕[Filters]()
     - ⭕[Format Response Data + Custom Formatters]()
     - ⭕[Model Binding + Custom Model Binding]()
     </details>
   - <details>
-    <summary><h3>⭕Security and Identity</h3></summary>
+    <summary><b>⭕Security and Identity</b></summary>
 
     - ⭕[Secrets Management]()
     - ⭕[Enable Cross-Origin Requests (CORS)]()
     </details>
   - <details>
-    <summary><h3>⭕Globalization and Localization</h3></summary>
+    <summary><b>⭕Globalization and Localization</b></summary>
 
     - ⭕[Yet to decide]()
     </details>
   - <details>
-    <summary><h3>🚧References</h3></summary>
+    <summary><b>🚧References</b></summary>
 
   - The Little ASP.NET Core Book → [PDF](https://s3.amazonaws.com/recaffeinate-files/LittleAspNetCoreBook.pdf), [GitBook](https://nbarbettini.gitbooks.io/little-asp-net-core-book/content/)
-    - [Advanced techniques around ASP.NET Core Users and their claims](https://www.thereformedprogrammer.net/advanced-techniques-around-asp-net-core-users-and-their-claims/)
+  - [Advanced techniques around ASP.NET Core Users and their claims](https://www.thereformedprogrammer.net/advanced-techniques-around-asp-net-core-users-and-their-claims/)
     </details>
 </details>
 
 ***
-
-
-## ⭕
 <details>
-  <summary><b>Click to expand</b></summary>
-
-  
-  
-</details>
-
-## ⭕Entity Framework
-<details>
-  <summary><b>Click to expand</b></summary>
+  <summary><h3>⭕ Entity Framework</h3></summary>
 
 </details>
 
-## 🚧SQL Server
+***
 <details>
-  <summary><b>Click to expand</b></summary>
+  <summary><h3>🚧 SQL Server</h3></summary>
 
   - [Table Variables, Table Valued Parameters, TempDB, and Temp Tables](https://github.com/phougatv/interview-preparation/wiki/Table-Variables,-Table-Valued-Parameters,-TempDB,-and-Temp-Tables)
   - [_References_](https://github.com/phougatv/interview-preparation/wiki/References-SQL-Server)
 </details>
+
+***
