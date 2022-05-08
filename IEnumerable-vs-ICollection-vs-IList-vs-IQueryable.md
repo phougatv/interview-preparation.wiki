@@ -87,3 +87,17 @@ You want complete control over the collection in terms of modification, sorting,
 </details>
 
 ***
+<details>
+  <summary><h2>References</h2></summary>
+
+- [IEnumerable<T> Interface](https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.ienumerable-1?view=net-6.0)
+- [ICollection<T> Interface](https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.icollection-1?redirectedfrom=MSDN&view=net-6.0)
+- [IList<T> Interface](https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.list-1?redirectedfrom=MSDN&view=net-6.0)
+- [Understanding IEnumerable, ICollection, IList and IQueryable interfaces in C#](https://victorakpan.com/blog/understanding-ienumerable-icollection-ilist-iqueryable-interfaces)
+- [When To Use IEnumerable, ICollection, IList And List](https://www.claudiobernasconi.ch/2013/07/22/when-to-use-ienumerable-icollection-ilist-and-list/)
+- [IEnumerable<T>,IQueryable<T>, ICollection<T> & IList<T>: What is the difference and Where to use what](https://codingcanvas.com/ienumerabletiqueryabletilistt-icollectiont-what-is-the-difference-and-where-to-use-what/)
+- [Why use ICollection and not IEnumerable or List<T> on many-many/one-many relationships?](https://stackoverflow.com/questions/10113244/why-use-icollection-and-not-ienumerable-or-listt-on-many-many-one-many-relatio#answer-10113331)
+- [IEnumerable vs ICollection vs IList vs IQueryable in C#](https://medium.com/developers-arena/ienumerable-vs-icollection-vs-ilist-vs-iqueryable-in-c-2101351453db)
+</details>
+
+***
