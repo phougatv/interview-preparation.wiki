@@ -1,0 +1,5 @@
+## IEnumerable
+
+## ICollection
+
+## IList
