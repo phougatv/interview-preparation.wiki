@@ -26,6 +26,8 @@ public interface IEnumerable<out T> : IEnumerable
 ### Use it when
 - You have to perform only read operation on the items of the collection. If you have to do anything more than this, prefer `ICollection` or `IList`.
 </details>
+
+***
 <details>
     <summary><h2>ICollection{T}</h2></summary>
 
@@ -66,6 +68,8 @@ public interface ICollection<T> : IEnumerable<T>
 ### Use it when
 Your needs to modify the collection are satisfied by the methods defined to manipulate the collection. In case you need more control over modification of the collection use `IList`.
 </details>
+
+***
 <details>
     <summary><h2>IList{T}</h2></summary>
 
@@ -81,3 +85,5 @@ Represents a strongly typed list of objects that can be accessed by index. Provi
 ### Use it when
 You want complete control over the collection in terms of modification, sorting, accessing etc.
 </details>
+
+***
