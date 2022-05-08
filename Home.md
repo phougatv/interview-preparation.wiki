@@ -93,7 +93,6 @@
   <summary><h3>🚧 C#</h3></summary>
 
 - 🚧[Constant vs Readonly vs Static]()
-- 🚧[IEnumerable vs ICollection vs IList]()
 - 🚧[Types](https://github.com/phougatv/interview-preparation/wiki/Types)
 - [_References_](https://github.com/phougatv/interview-preparation/wiki/References-C%23)
 </details>
@@ -105,7 +104,7 @@
   - <details>
       <summary>⭕ <b>Fundamentals</b></summary>
 
-      - ⭕[IEnumerable vs ICollection vs IList](https://github.com/phougatv/interview-preparation/wiki/IEnumerable-vs-ICollection-vs-IList)
+      - ✔️ [IEnumerable vs ICollection vs IList](https://github.com/phougatv/interview-preparation/wiki/IEnumerable-vs-ICollection-vs-IList)
       - ⭕[Base Types Overview]()
       - ⭕[Generic Types](https://github.com/phougatv/interview-preparation/wiki/Generic-Types)
       - ⭕[Collections and Data Structures](https://github.com/phougatv/interview-preparation/wiki/Collections-and-Data-Structures)
