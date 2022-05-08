@@ -48,14 +48,20 @@
     <summary>⭕ <b>Searching</b></summary>
 
       - <details>
-        <summary>⭕ String-searching Algorithms</summary>
+        <summary>⭕ String-searching algorithms</summary>
 
         - Knuth-Morris-Pratt
         - Boyer-Moore
         </details>
       - <details>
-        <summary>⭕ String-searching Algorithms</summary>
+        <summary>⭕ Array searching algorithms</summary>
 
+          - Linear Search
+          - Jump Search
+          - Interpolation Search
+          - Binary Search
+          - Exponential Search
+          - Ternary Search
         </details>
     </details>
 </details>
@@ -73,6 +79,13 @@
     - [Interface Segregation]()
     - [Dependency Inversion]()
     </details>
+</details>
+
+***
+<details>
+  <summary><h3>⭕ REST</h3></summary>
+
+  - [References](https://github.com/phougatv/interview-preparation/wiki/References-REST)
 </details>
 
 ***
@@ -134,13 +147,6 @@
     </details>
 
   - [_References_](https://github.com/phougatv/interview-preparation/wiki/References-.NET)
-</details>
-
-***
-<details>
-  <summary><h3>⭕ REST</h3></summary>
-
-  - [References](https://github.com/phougatv/interview-preparation/wiki/References-REST)
 </details>
 
 ***
