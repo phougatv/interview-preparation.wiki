@@ -104,7 +104,7 @@
   - <details>
       <summary>⭕ <b>Fundamentals</b></summary>
 
-      - ✔️ [IEnumerable vs ICollection vs IList](https://github.com/phougatv/interview-preparation/wiki/IEnumerable-vs-ICollection-vs-IList)
+      - 🚧 [IEnumerable vs ICollection vs IList vs IQueryable](https://github.com/phougatv/interview-preparation/wiki/IEnumerable-vs-ICollection-vs-IList-vs-IQueryable)
       - ⭕[Base Types Overview]()
       - ⭕[Generic Types](https://github.com/phougatv/interview-preparation/wiki/Generic-Types)
       - ⭕[Collections and Data Structures](https://github.com/phougatv/interview-preparation/wiki/Collections-and-Data-Structures)
