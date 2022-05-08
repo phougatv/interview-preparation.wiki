@@ -34,15 +34,15 @@
   - <details>
     <summary>⭕ <b>Sorting</b></summary>
 
-    - Selection sort
-    - Insertion sort
-    - Bubble sort
-    - Quick sort
-    - Merge sort
-    - Intro sort
-    - Heap sort
-    - Block sort
-    - Cube sort
+      - Selection sort
+      - Insertion sort
+      - Bubble sort
+      - Quick sort
+      - Merge sort
+      - Intro sort
+      - Heap sort
+      - Block sort
+      - Cube sort
     </details>
   - <details>
     <summary>⭕ <b>Searching</b></summary>
@@ -50,17 +50,17 @@
       - <details>
         <summary>⭕ String-searching algorithms</summary>
 
-        - Knuth-Morris-Pratt
-        - Boyer-Moore
+          - Boyer-Moore
+          - Knuth-Morris-Pratt
         </details>
       - <details>
         <summary>⭕ Array searching algorithms</summary>
 
-          - Linear Search
-          - Jump Search
-          - Interpolation Search
           - Binary Search
           - Exponential Search
+          - Interpolation Search
+          - Jump Search
+          - Linear Search
           - Ternary Search
         </details>
     </details>
