@@ -56,12 +56,12 @@
       - <details>
         <summary>⭕ Array searching algorithms</summary>
 
-          - Binary Search
-          - Exponential Search
-          - Interpolation Search
-          - Jump Search
-          - Linear Search
-          - Ternary Search
+          - [Binary Search]()
+          - [Exponential Search]()
+          - [Interpolation Search]()
+          - [Jump Search](https://github.com/phougatv/interview-preparation/wiki/Jump-Search)
+          - [Linear Search]()
+          - [Ternary Search]()
         </details>
     </details>
 </details>
