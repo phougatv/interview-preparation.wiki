@@ -105,7 +105,8 @@
       <summary>⭕ <b>Fundamentals</b></summary>
 
       - ✔️ [IEnumerable vs ICollection vs IList vs IQueryable](https://github.com/phougatv/interview-preparation/wiki/IEnumerable-vs-ICollection-vs-IList-vs-IQueryable)
-      - 🚧 [IComparable<T> vs IComparer<T> vs IEquatable<T>]()
+      - ✔️ [IComparable vs IComparer](https://github.com/phougatv/interview-preparation/wiki/IComparable-vs-IComparer)
+      - 🚧 [IEquatable vs IEqualityComparer]()
       - ⭕[Base Types Overview]()
       - ⭕[Generic Types](https://github.com/phougatv/interview-preparation/wiki/Generic-Types)
       - ⭕[Collections and Data Structures](https://github.com/phougatv/interview-preparation/wiki/Collections-and-Data-Structures)
