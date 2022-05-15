@@ -1,4 +1,5 @@
-## IComparable
+<details>
+  <summary><h2>IComparable</h2></summary>
 
 ### Definition
 This interface is implemented by types whose values can be ordered or sorted. It requires that implementing types define a single method, [`CompareTo(Object)`](https://docs.microsoft.com/en-us/dotnet/api/system.icomparable.compareto?view=net-6.0#system-icomparable-compareto(system-object)), that indicates whether the position of the current instance in the sort order is before, after, or the same as a second object of the same type.
@@ -52,8 +53,12 @@ The implementation of the `IComparable.CompareTo(Object)` method must return an 
 ### When to use it?
 - Your custom type needs to be ordered or sorted.
 - Your custom type needs a default sort order.
+</details>
 
-## IComparer
+***
+<details>
+  <summary><h2>IComparer</h2></summary>
+
 ### Definition
 The role of `IComparer` is to provide more comparison mechanisms or even customize the sort order of a type's collection.
 
@@ -105,3 +110,6 @@ The `IComparer.Compare` method requires a tertiary comparison. 1, 0, or -1 is re
 - You need more comparison mechanism.
     - You need to sort an array of `Person` based on property: `FirstName` or `LastName` etc.
 - You need to customize the sort order.
+</details>
+
+***
