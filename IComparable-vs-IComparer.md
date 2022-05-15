@@ -10,7 +10,7 @@ This interface is implemented by types whose values can be ordered or sorted. It
 For example, if you have an array of objects of type `Person` (your custom type), and you call `Array.Sort` on that array, `IComparable.CompareTo(Object)` provides the comparison of `persons` during the sort.
 ```
 //Method definition provided by the class that implements IComparable
-public class Person : IComparable
+public class Person : IComparable<Person>
 {
     public Int32 Age { get; private set; }
     //Other definition of the class.
@@ -69,7 +69,7 @@ The role of `IComparer` is to provide more comparison mechanisms or even customi
 ### Example
 In the following example we compare the `Age` of a `person` in a reverse order.
 ```
-public class Person : IComparable
+public class Person : IComparable<Person>
 {
     public Int32 Age { get; private set; }
     //Other definition of the class.
@@ -83,7 +83,7 @@ public class Person : IComparable
         return 0;
     }
 
-    public class ReversePersonBasedOnAge : IComparer
+    public class ReversePersonBasedOnAge : IComparer<Person>
     {
         if (this.Age > obj.Age)
             return -1;
