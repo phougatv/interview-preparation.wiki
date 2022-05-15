@@ -2,6 +2,8 @@
   <summary><h2>IComparable</h2></summary>
 
 ### Definition
+Defines an interface for a class that implements `CompareTo` method, that takes another object of the same type and compares the current object to the passed one. It internalizes the comparison to the object, allowing for a more inline comparison operation, and is useful when there is only one logical way or an overwhelmingly common default way, to compare objects of a type.
+
 This interface is implemented by types whose values can be ordered or sorted. It requires that implementing types define a single method, [`CompareTo(Object)`](https://docs.microsoft.com/en-us/dotnet/api/system.icomparable.compareto?view=net-6.0#system-icomparable-compareto(system-object)), that indicates whether the position of the current instance in the sort order is before, after, or the same as a second object of the same type.
 
 ### Example
@@ -60,6 +62,8 @@ The implementation of the `IComparable.CompareTo(Object)` method must return an 
   <summary><h2>IComparer</h2></summary>
 
 ### Definition
+Defines an interface with a `Compare()` method that takes 2 objects of another type (which don't have to implement `IComparable`) and compares them. This externalizes the comparison, and is useful when there are many feasible ways to compare two objects of one type, or when the type doesn't implement `IComparable` (or the `IComparable` implementation compares a different way than what you want) and you don't have control over that type's source.
+
 The role of `IComparer` is to provide more comparison mechanisms or even customize the sort order of a type's collection.
 
 ### Example
@@ -110,6 +114,20 @@ The `IComparer.Compare` method requires a tertiary comparison. 1, 0, or -1 is re
 - You need more comparison mechanism.
     - You need to sort an array of `Person` based on property: `FirstName` or `LastName` etc.
 - You need to customize the sort order.
+
+### Note:
+**Ideally you can have only one `IComparable<T>` while multiple `IComparer<T>` is possible based on different criteria.**
+</details>
+
+***
+<details>
+  <summary><h2>References</h2></summary>
+
+- [Use the IComparable and IComparer interfaces in Visual C#](https://docs.microsoft.com/en-us/troubleshoot/developer/visualstudio/csharp/language-compilers/use-icomparable-icomparer)
+- [IComparable Interface](https://docs.microsoft.com/en-us/dotnet/api/system.icomparable?view=net-6.0)
+- [IComparer Interface](https://docs.microsoft.com/en-us/dotnet/api/system.collections.icomparer?view=net-6.0)
+- [Difference between IComparable and IComparer first answer](https://stackoverflow.com/questions/5980780/difference-between-icomparable-and-icomparer#answer-13750277)
+- [Difference between IComparable and IComparer second answer](https://stackoverflow.com/questions/5980780/difference-between-icomparable-and-icomparer#answer-5980851)
 </details>
 
 ***
