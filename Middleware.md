@@ -8,7 +8,7 @@
 - [Write custom ASP.NET Core middleware](#write-custom-aspnet-core-middleware)
     - [Convention-based middleware activation](#convention-based-middleware-activation)
     - [Factory-based middleware activation](#factory-based-middleware-activation)
-- [Test ASP.NET Core middleware](#test-aspnet-core-middleware)
+- [Test ASP.NET Core middleware](https://docs.microsoft.com/en-us/aspnet/core/test/middleware?view=aspnetcore-6.0)
 - [References](#references)
 </details>
 
@@ -114,7 +114,48 @@ public void Configure(IApplicationBuilder app)
     }
     ```
 - **Run** → is always terminal and terminates the pipeline upon the first encounter during the execution.
-- **Map** →
+- **Map** → is used as a convention for branching the pipeline. `Map` branches the request pipeline based on matches of the given request path. If the request path starts with the given path, the branch is executed.
+    ```
+    var builder = WebApplication.CreateBuilder(args);
+    var app = builder.Build();
+    
+    app.Map("/map1", HandleMapTest1);
+    
+    app.Map("/map2", HandleMapTest2);
+
+    app.Run(async context =>
+    {
+        await context.Response.WriteAsync("Hello from non-Map delegate. <p>");
+    });
+
+    app.Run();
+
+    static void HandleMapTest1(IApplicationBuilder app)
+    {
+        app.Run(async context =>
+        {
+            await context.Response.WriteAsync("Map Test 1");
+        });
+    }
+
+    static void HandleMapTest2(IApplicationBuilder app)
+    {
+        app.Run(async context =>
+        {
+            await context.Response.WriteAsync("Map Test 2");
+        });
+    }
+    ```
+    The following table shows the requests and responses from `http://localhost:1234` using the preceding code.
+
+    | Request | Response |
+    | --- | --- |
+    | `localhost:1234` | Hello from non-Map delegate |
+    | `localhost:1234/map1` | Map Test 1 |
+    | `localhost:1234/map2` | Map Test 2 |
+    | `localhost:1234/map3` | Hello from non-Map delegate |
+
+    For more details visit [Branch the middleware pipeline @ MSDN](https://docs.microsoft.com/en-us/aspnet/core/fundamentals/middleware/?view=aspnetcore-6.0#branch-the-middleware-pipeline).
 
 ## Execution Order
 The following diagram shows the complete request processing pipeline for ASP.NET Core. We have full control over how to reorder existing middleware or inject new custom middleware based on our scenarios.
@@ -361,12 +402,6 @@ var app = builder.Build();
 app.UseConventionalMiddleware();
 app.UseFactoryActivatedMiddleware();
 ```
-</details>
-
-<details>
-  <summary><h1>Test ASP.NET Core middleware</h1></summary>
-
-
 </details>
 
 <details>
