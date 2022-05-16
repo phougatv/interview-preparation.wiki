@@ -156,7 +156,7 @@
 <details>
   <summary><h3>⭕ ASP.NET Core</h3></summary>
 
-  - 🚧[Middleware](https://github.com/phougatv/interview-preparation/wiki/Middleware)
+  - ✔️ [Middleware](https://github.com/phougatv/interview-preparation/wiki/Middleware)
   - ⭕[Routing]()
   - ⭕[Filters]()
   - ⭕[Format Response Data + Custom Formatters]()
