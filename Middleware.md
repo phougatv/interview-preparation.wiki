@@ -405,7 +405,7 @@ app.UseFactoryActivatedMiddleware();
 </details>
 
 <details>
-    <summary><h2>References</h2></summary>
+    <summary><h1>References</h1></summary>
 
 In case you need a detailed version, go through the first 3 references thoroughly, I doubt you will need anything else.
 - [ASP.NET Core Middleware](https://docs.microsoft.com/en-us/aspnet/core/fundamentals/middleware/index)
