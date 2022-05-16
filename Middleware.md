@@ -1,9 +1,23 @@
 <details>
-    <summary><h2>HTTP Request Pipeline</h2></summary>
+  <summary><h4>In this article</h4></summary>
+
+- [What is HTTP Request Pipeline?](#what-is-http-request-pipeline)
+- [Middleware](#middleware)
+    - [Introduction](#introduction)
+    - [Execution order](#execution-order)
+- [Write custom ASP.NET Core middleware](#write-custom-aspnet-core-middleware)
+    - [Convention-based middleware activation](#convention-based-middleware-activation)
+    - [Factory-based middleware activation](#factory-based-middleware-activation)
+- [Test ASP.NET Core middleware](#test-aspnet-core-middleware)
+- [References](#references)
+</details>
+
+<details>
+    <summary><h1>What is HTTP Request Pipeline?</h1></summary>
 
 The _Request Pipeline_ is a mechanism used by ASP.NET Core applications to process the HTTP requests and responses. The individual component that builds the request pipeline are called [_Request Delegates_](https://github.com/dotnet/aspnetcore/blob/main/src/Http/Http.Abstractions/src/RequestDelegate.cs).
 
-RequestDelegate.cs →
+`RequestDelegate.cs` source-code →
 ```
 // Licensed to the .NET Foundation under one or more agreements.
 // The .NET Foundation licenses this file to you under the MIT license.
@@ -21,12 +35,13 @@ The `RequestDelegate` type represents any `Task` returning method, which has a s
 </details>
 
 <details>
-    <summary><h2>Middleware Components</h2></summary>
+  <summary><h1>Middleware</h1></summary>
 
+## Introduction
 ASP.NET Core request handling is achieved by chaining one or more `RequestDelegate` instances together. At a higher level, we often see this as a sequence of middleware components.  
 Each middleware component →  
 - Chooses whether to pass the request to the next component in the pipeline.
-- Can perform action work before and after the next component in the pipeline.
+- Can perform action before and after the next component in the pipeline.
 
 When defining a middleware class, one of the main requirements is that it include a method named either `Invoke` or `InvokeAsync`, the later is more commonly used. If you focus on the signature, you will see that it matches the signature of a `RequestDelegate`.
 ```
@@ -69,9 +84,9 @@ namespace Culture
 The following diagram demonstrates the concept. The thread of execution follows the black arrows.
 ![Middleware execution](https://docs.microsoft.com/en-us/aspnet/core/fundamentals/middleware/index/_static/request-delegate-pipeline.png?view=aspnetcore-6.0)
 
-### Inline Middleware
+#### What is an inline-middleware?
 An individual _Request Delegates_ can be specified in-line as an anonymous method (called in-line middleware), or it can be defined in a reusable class.  
-This is done with the help of IApplicationBuilder extension methods ([Run](https://docs.microsoft.com/en-us/dotnet/api/microsoft.aspnetcore.builder.runextensions.run), [Use](https://docs.microsoft.com/en-us/dotnet/api/microsoft.aspnetcore.builder.useextensions.use) & [Map](https://docs.microsoft.com/en-us/dotnet/api/microsoft.aspnetcore.builder.mapextensions.map)) provided for configuring the _Request Delegates_.
+This is done with the help of `IApplicationBuilder` extension methods ([Run](https://docs.microsoft.com/en-us/dotnet/api/microsoft.aspnetcore.builder.runextensions.run), [Use](https://docs.microsoft.com/en-us/dotnet/api/microsoft.aspnetcore.builder.useextensions.use) & [Map](https://docs.microsoft.com/en-us/dotnet/api/microsoft.aspnetcore.builder.mapextensions.map)) provided for configuring the _Request Delegates_.
 
 ```
 public void Configure(IApplicationBuilder app)
@@ -88,7 +103,7 @@ public void Configure(IApplicationBuilder app)
     });
 }
 ```
-### Use, Run, and Map
+#### Use, Run, and Map
 - **Use** → is used to chain multiple request delegates together. The next parameter represents the next delegate in the pipeline. You can short-circuit the pipeline by not calling the next parameter. You can typically perform actions both before and after the next delegate, as the following example demonstrates:
     ```
     app.Use(async (context, next) =>
@@ -101,11 +116,7 @@ public void Configure(IApplicationBuilder app)
 - **Run** → is always terminal and terminates the pipeline upon the first encounter during the execution.
 - **Map** →
 
-</details>
-
-<details>
-    <summary><h2>Middleware Order</h2></summary>
-
+## Execution Order
 The following diagram shows the complete request processing pipeline for ASP.NET Core. We have full control over how to reorder existing middleware or inject new custom middleware based on our scenarios.
 ![Middleware order](https://docs.microsoft.com/en-us/aspnet/core/fundamentals/middleware/index/_static/middleware-pipeline.svg?view=aspnetcore-6.0)
 
@@ -116,8 +127,9 @@ The **Endpoint** middleware in the preceding diagram executes the filter pipelin
 </details>
 
 <details>
-    <summary><h2>Convention-based middleware activation</h2></summary>
+  <summary><h1>Write custom ASP.NET Core middleware</h2></summary>
 
+## Convention-based middleware activation
 Middleware is generally encapsulated in a class and exposed with an extension method. Consider the following middleware, which sets the culture for the current request from a query string:
 ```
 public class Startup
@@ -224,7 +236,7 @@ public class Startup
 }
 ```
 
-Middleware is constructed once per application lifetime. Because middleware is constructed at app startup, not per-request, _scoped_ lifetime services used by middleware constructors aren't shared with other dependency-injected types during each request. If you must share a _scoped_ service between your middleware and other types, add these services to the `InvokeAsync` method's signature. The `InvokeAsync` method can accept additional parameters that are populated by DI:
+Convention-based middleware is constructed once per application lifetime. Because middleware is constructed at app startup, not per-request, _scoped_ lifetime services used by middleware constructors aren't shared with other dependency-injected types during each request. If you must share a _scoped_ service between your middleware and other types, add these services to the `InvokeAsync` method's signature. The `InvokeAsync` method can accept additional parameters that are populated by DI:
 ```
 public class CustomMiddleware
 {
@@ -243,11 +255,8 @@ public class CustomMiddleware
     }
 }
 ```
-</details>
 
-<details>
-    <summary><h2>Factory-based middleware activation</h2></summary>
-
+## Factory-based middleware activation
 `IMiddlewareFactory`/`IMiddleware` is an extensibility point for middleware activation.
 
 `UseMiddleware` extension methods check if a middleware's registered type implements `IMiddleware`. If it does, the `IMiddlewareFactory` instance registered in the container is used to resolve the `IMiddleware` implementation instead of using the convention-based middleware activation logic. The middleware is registered as a _scoped_ or _transient_ service in the app's service container.
@@ -255,6 +264,109 @@ public class CustomMiddleware
 Benefits:
 - Activation per client request (injection of scoped services)
 - Strong typing of middleware
+
+IMiddleware is activated per client request (connection), so scoped services can be injected into the middleware's constructor.
+
+### IMiddleware
+[IMiddleware](https://docs.microsoft.com/en-us/dotnet/api/microsoft.aspnetcore.http.imiddleware) defines middleware for the app's request pipeline. The [InvokeAsync(HttpContext, RequestDelegate)](https://docs.microsoft.com/en-us/dotnet/api/microsoft.aspnetcore.http.imiddleware.invokeasync) method handles requests and returns a [Task](https://docs.microsoft.com/en-us/dotnet/api/system.threading.tasks.task) that represents the execution of the middleware.
+
+Middleware activated by convention:
+```
+public class ConventionalMiddleware
+{
+    private readonly RequestDelegate _next;
+
+    public ConventionalMiddleware(RequestDelegate next)
+        => _next = next;
+
+    public async Task InvokeAsync(HttpContext context, SampleDbContext dbContext)
+    {
+        var keyValue = context.Request.Query["key"];
+
+        if (!string.IsNullOrWhiteSpace(keyValue))
+        {
+            dbContext.Requests.Add(new Request("Conventional", keyValue));
+
+            await dbContext.SaveChangesAsync();
+        }
+
+        await _next(context);
+    }
+}
+```
+
+Middleware activated by MiddlewareFactory:
+```
+public class FactoryActivatedMiddleware : IMiddleware
+{
+    private readonly SampleDbContext _dbContext;
+
+    public FactoryActivatedMiddleware(SampleDbContext dbContext)
+        => _dbContext = dbContext;
+
+    public async Task InvokeAsync(HttpContext context, RequestDelegate next)
+    {
+        var keyValue = context.Request.Query["key"];
+
+        if (!string.IsNullOrWhiteSpace(keyValue))
+        {
+            _dbContext.Requests.Add(new Request("Factory", keyValue));
+
+            await _dbContext.SaveChangesAsync();
+        }
+
+        await next(context);
+    }
+}
+```
+
+Extensions are created for the middleware:
+```
+public static class MiddlewareExtensions
+{
+    public static IApplicationBuilder UseConventionalMiddleware(
+        this IApplicationBuilder app)
+        => app.UseMiddleware<ConventionalMiddleware>();
+
+    public static IApplicationBuilder UseFactoryActivatedMiddleware(
+        this IApplicationBuilder app)
+        => app.UseMiddleware<FactoryActivatedMiddleware>();
+}
+```
+
+It isn't possible to pass objects to the factory-activated middleware with [UseMiddleware](https://docs.microsoft.com/en-us/dotnet/api/microsoft.aspnetcore.builder.usemiddlewareextensions.usemiddleware):
+```
+public static IApplicationBuilder UseFactoryActivatedMiddleware(
+    this IApplicationBuilder app, bool option)
+{
+    // Passing 'option' as an argument throws a NotSupportedException at runtime.
+    return app.UseMiddleware<FactoryActivatedMiddleware>(option);
+}
+```
+
+The factory-activated middleware is added to the built-in container in `Program.cs`:
+```
+var builder = WebApplication.CreateBuilder(args);
+
+builder.Services.AddDbContext<SampleDbContext>
+    (options => options.UseInMemoryDatabase("SampleDb"));
+
+builder.Services.AddTransient<FactoryActivatedMiddleware>();
+```
+
+Both middleware are registered in the request processing pipeline, also in `Program.cs`:
+```
+var app = builder.Build();
+
+app.UseConventionalMiddleware();
+app.UseFactoryActivatedMiddleware();
+```
+</details>
+
+<details>
+  <summary><h1>Test ASP.NET Core middleware</h1></summary>
+
+
 </details>
 
 <details>
