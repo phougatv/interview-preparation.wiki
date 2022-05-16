@@ -107,6 +107,8 @@
       - ✔️ [IEnumerable vs ICollection vs IList vs IQueryable](https://github.com/phougatv/interview-preparation/wiki/IEnumerable-vs-ICollection-vs-IList-vs-IQueryable)
       - ✔️ [IComparable vs IComparer](https://github.com/phougatv/interview-preparation/wiki/IComparable-vs-IComparer)
       - ✔️ [IEquatable vs IEqualityComparer](https://github.com/phougatv/interview-preparation/wiki/IEquatable-vs-IEqualityComparer)
+      - 🚧 [Covariance and Contravariance]()
+      - 🚧 [{out T} vs {in T} vs {T}]()
       - ⭕[Base Types Overview]()
       - ⭕[Generic Types](https://github.com/phougatv/interview-preparation/wiki/Generic-Types)
       - ⭕[Collections and Data Structures](https://github.com/phougatv/interview-preparation/wiki/Collections-and-Data-Structures)
