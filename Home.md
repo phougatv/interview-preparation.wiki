@@ -156,29 +156,17 @@
 <details>
   <summary><h3>⭕ ASP.NET Core</h3></summary>
 
-  - <details>
-    <summary><b>🚧Fundamentals</b></summary>
-
-    - 🚧[Middleware](https://github.com/phougatv/interview-preparation/wiki/Middleware)
-    - ⭕[Routing]()
-    </details>
-  - <details>
-    <summary><b>⭕Advanced</b></summary>
-
-    - ⭕[Filters]()
-    - ⭕[Format Response Data + Custom Formatters]()
-    - ⭕[Model Binding + Custom Model Binding]()
-    </details>
+  - 🚧[Middleware](https://github.com/phougatv/interview-preparation/wiki/Middleware)
+  - ⭕[Routing]()
+  - ⭕[Filters]()
+  - ⭕[Format Response Data + Custom Formatters]()
+  - ⭕[Model Binding + Custom Model Binding]()
+  - ⭕[Globalization and Localization]()
   - <details>
     <summary><b>⭕Security and Identity</b></summary>
 
     - ⭕[Secrets Management]()
     - ⭕[Enable Cross-Origin Requests (CORS)]()
-    </details>
-  - <details>
-    <summary><b>⭕Globalization and Localization</b></summary>
-
-    - ⭕[Yet to decide]()
     </details>
   - <details>
     <summary><b>🚧References</b></summary>
