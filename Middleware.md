@@ -405,7 +405,7 @@ Each middleware component →
     ```
 </details>
 
-#References
+# References
 In case you need a detailed version, go through the first 3 references thoroughly, I doubt you will need anything else.
 - [ASP.NET Core Middleware](https://docs.microsoft.com/en-us/aspnet/core/fundamentals/middleware/index)
 - [Write custom ASP.NET Core middleware](https://docs.microsoft.com/en-us/aspnet/core/fundamentals/middleware/write?view=aspnetcore-3.1)
