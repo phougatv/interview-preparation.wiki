@@ -405,9 +405,7 @@ Each middleware component →
     ```
 </details>
 
-<details>
-    <summary><h1>References</h1></summary>
-
+#References
 In case you need a detailed version, go through the first 3 references thoroughly, I doubt you will need anything else.
 - [ASP.NET Core Middleware](https://docs.microsoft.com/en-us/aspnet/core/fundamentals/middleware/index)
 - [Write custom ASP.NET Core middleware](https://docs.microsoft.com/en-us/aspnet/core/fundamentals/middleware/write?view=aspnetcore-3.1)
@@ -415,4 +413,3 @@ In case you need a detailed version, go through the first 3 references thoroughl
 - [How is the ASP.NET Core Middleware Pipeline built?](https://www.stevejgordon.co.uk/how-is-the-asp-net-core-middleware-pipeline-built)
 - [Middleware in ASP.NET Core Web API](https://dotnettutorials.net/lesson/middleware-in-asp-net-core-web-api/)
 - [Middleware and Request Pipeline in ASP.NET Core](https://www.tektutorialshub.com/asp-net-core/asp-net-core-middleware-request-pipeline/#:~:text=The%20Request%20Pipeline%20is%20the,through%20the%20pipeline%20and%20back)
-</details>
