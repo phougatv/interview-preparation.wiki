@@ -104,6 +104,7 @@
   - <details>
       <summary>⭕ <b>Fundamentals</b></summary>
 
+      - 🚧 [GetHashCode in .NET]()
       - ✔️ [IEnumerable vs ICollection vs IList vs IQueryable](https://github.com/phougatv/interview-preparation/wiki/IEnumerable-vs-ICollection-vs-IList-vs-IQueryable)
       - ✔️ [IComparable vs IComparer](https://github.com/phougatv/interview-preparation/wiki/IComparable-vs-IComparer)
       - ✔️ [IEquatable vs IEqualityComparer](https://github.com/phougatv/interview-preparation/wiki/IEquatable-vs-IEqualityComparer)
